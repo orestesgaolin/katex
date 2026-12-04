@@ -1,6 +1,6 @@
 /// Parser handlers for KaTeX's `enclose` group, ported from
 /// `reference/node_modules/katex/src/functions/enclose.ts` (pinned KaTeX
-/// 0.17.0): `\colorbox`, `\fcolorbox`, `\fbox`, `\cancel`, `\bcancel`,
+/// 0.19.1): `\colorbox`, `\fcolorbox`, `\fbox`, `\cancel`, `\bcancel`,
 /// `\xcancel`, `\sout`, `\angl`.
 ///
 /// `\boxed` and `\angln` are macros (registered in `parse/macros.dart`, not

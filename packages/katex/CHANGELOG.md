@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.0
+
+- Requires `katex_dart` ^0.2.0 (KaTeX 0.19.1 parity: `\reflectbox`, `\mapsfrom`, parser and
+  strict-mode fixes — see its changelog).
+- Paint mirrored spans (`SpanNode.reflect`) for `\reflectbox`, `\mathreflectbox` and
+  `\mapsfrom`, in both `Math` and the per-glyph reveal of `AnimatedMath`.
+
 ## 1.0.0
 
 Initial release. A Flutter widget that renders LaTeX math using the pure-Dart

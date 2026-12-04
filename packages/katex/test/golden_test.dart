@@ -49,6 +49,7 @@
 /// ```sh
 /// flutter test --update-goldens test/golden_test.dart
 /// ```
+@Tags(['golden'])
 library;
 
 import 'dart:io';

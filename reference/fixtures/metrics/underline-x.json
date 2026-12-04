@@ -23,32 +23,32 @@
     },
     {
       "classes": [
-        "base"
+        "katex-base"
       ],
       "depth": 0.2,
       "height": 0.43056,
-      "path": "root/1:katex-html/0:base",
+      "path": "root/1:katex-html/0:katex-base",
       "type": "Span",
       "width": null
     },
     {
       "classes": [
-        "strut"
+        "katex-strut"
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/1:katex-html/0:base/0:strut",
+      "path": "root/1:katex-html/0:katex-base/0:katex-strut",
       "type": "Span",
       "width": null
     },
     {
       "classes": [
         "mord",
-        "underline"
+        "katex-underline"
       ],
       "depth": 0.2,
       "height": 0.43056,
-      "path": "root/1:katex-html/0:base/1:mord.underline",
+      "path": "root/1:katex-html/0:katex-base/1:mord.katex-underline",
       "type": "Span",
       "width": null
     },
@@ -59,7 +59,7 @@
       ],
       "depth": 0.2,
       "height": 0.43056,
-      "path": "root/1:katex-html/0:base/1:mord.underline/0:vlist-t.vlist-t2",
+      "path": "root/1:katex-html/0:katex-base/1:mord.katex-underline/0:vlist-t.vlist-t2",
       "type": "Span",
       "width": null
     },
@@ -69,7 +69,7 @@
       ],
       "depth": 0,
       "height": 0.43056,
-      "path": "root/1:katex-html/0:base/1:mord.underline/0:vlist-t.vlist-t2/0:vlist-r",
+      "path": "root/1:katex-html/0:katex-base/1:mord.katex-underline/0:vlist-t.vlist-t2/0:vlist-r",
       "type": "Span",
       "width": null
     },
@@ -79,7 +79,7 @@
       ],
       "depth": 0,
       "height": 0.43056,
-      "path": "root/1:katex-html/0:base/1:mord.underline/0:vlist-t.vlist-t2/0:vlist-r/0:vlist",
+      "path": "root/1:katex-html/0:katex-base/1:mord.katex-underline/0:vlist-t.vlist-t2/0:vlist-r/0:vlist",
       "type": "Span",
       "width": null
     },
@@ -87,7 +87,7 @@
       "classes": [],
       "depth": 0,
       "height": 0.04,
-      "path": "root/1:katex-html/0:base/1:mord.underline/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span",
+      "path": "root/1:katex-html/0:katex-base/1:mord.katex-underline/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span",
       "type": "Span",
       "width": null
     },
@@ -97,7 +97,7 @@
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/1:katex-html/0:base/1:mord.underline/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/0:pstrut",
+      "path": "root/1:katex-html/0:katex-base/1:mord.katex-underline/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/0:pstrut",
       "type": "Span",
       "width": null
     },
@@ -107,7 +107,7 @@
       ],
       "depth": 0,
       "height": 0.04,
-      "path": "root/1:katex-html/0:base/1:mord.underline/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/1:underline-line",
+      "path": "root/1:katex-html/0:katex-base/1:mord.katex-underline/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/1:underline-line",
       "type": "Span",
       "width": null
     },
@@ -115,7 +115,7 @@
       "classes": [],
       "depth": 0,
       "height": 0.43056,
-      "path": "root/1:katex-html/0:base/1:mord.underline/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span",
+      "path": "root/1:katex-html/0:katex-base/1:mord.katex-underline/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span",
       "type": "Span",
       "width": null
     },
@@ -125,7 +125,7 @@
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/1:katex-html/0:base/1:mord.underline/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/0:pstrut",
+      "path": "root/1:katex-html/0:katex-base/1:mord.katex-underline/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/0:pstrut",
       "type": "Span",
       "width": null
     },
@@ -135,7 +135,7 @@
       ],
       "depth": 0,
       "height": 0.43056,
-      "path": "root/1:katex-html/0:base/1:mord.underline/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/1:mord",
+      "path": "root/1:katex-html/0:katex-base/1:mord.katex-underline/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/1:mord",
       "type": "Span",
       "width": null
     },
@@ -146,7 +146,7 @@
       ],
       "depth": 0,
       "height": 0.43056,
-      "path": "root/1:katex-html/0:base/1:mord.underline/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/1:mord/0:mord.mathnormal",
+      "path": "root/1:katex-html/0:katex-base/1:mord.katex-underline/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/1:mord/0:mord.mathnormal",
       "type": "SymbolNode",
       "width": 0.57153
     },
@@ -156,7 +156,7 @@
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/1:katex-html/0:base/1:mord.underline/0:vlist-t.vlist-t2/0:vlist-r/1:vlist-s",
+      "path": "root/1:katex-html/0:katex-base/1:mord.katex-underline/0:vlist-t.vlist-t2/0:vlist-r/1:vlist-s",
       "type": "Span",
       "width": null
     },
@@ -164,7 +164,7 @@
       "classes": [],
       "depth": 0,
       "height": 0,
-      "path": "root/1:katex-html/0:base/1:mord.underline/0:vlist-t.vlist-t2/0:vlist-r/1:vlist-s/0:SymbolNode",
+      "path": "root/1:katex-html/0:katex-base/1:mord.katex-underline/0:vlist-t.vlist-t2/0:vlist-r/1:vlist-s/0:SymbolNode",
       "type": "SymbolNode",
       "width": 0
     },
@@ -174,7 +174,7 @@
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/1:katex-html/0:base/1:mord.underline/0:vlist-t.vlist-t2/1:vlist-r",
+      "path": "root/1:katex-html/0:katex-base/1:mord.katex-underline/0:vlist-t.vlist-t2/1:vlist-r",
       "type": "Span",
       "width": null
     },
@@ -184,7 +184,7 @@
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/1:katex-html/0:base/1:mord.underline/0:vlist-t.vlist-t2/1:vlist-r/0:vlist",
+      "path": "root/1:katex-html/0:katex-base/1:mord.katex-underline/0:vlist-t.vlist-t2/1:vlist-r/0:vlist",
       "type": "Span",
       "width": null
     },
@@ -192,7 +192,7 @@
       "classes": [],
       "depth": 0,
       "height": 0,
-      "path": "root/1:katex-html/0:base/1:mord.underline/0:vlist-t.vlist-t2/1:vlist-r/0:vlist/0:Span",
+      "path": "root/1:katex-html/0:katex-base/1:mord.katex-underline/0:vlist-t.vlist-t2/1:vlist-r/0:vlist/0:Span",
       "type": "Span",
       "width": null
     }
@@ -201,10 +201,10 @@
   "dpr": 2,
   "fallback": false,
   "id": "underline-x",
-  "katexVersion": "0.17.0",
+  "katexVersion": "0.19.1",
   "pixelBox": {
-    "height": 65,
-    "width": 25.781
+    "height": 68,
+    "width": 33.234
   },
   "root": {
     "classes": [

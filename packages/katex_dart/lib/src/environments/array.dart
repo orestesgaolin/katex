@@ -34,8 +34,6 @@ SymbolParseNode _assertSymbolNode(ParseNode node) {
   return sym;
 }
 
-TextOrdNode _assertTextord(ParseNode node) => assertNodeType(node, 'textord');
-
 OrdGroupNode _assertOrdgroup(ParseNode node) => assertNodeType(node, 'ordgroup');
 
 StylingNode _assertStyling(ParseNode node) => assertNodeType(node, 'styling');
@@ -185,14 +183,20 @@ ArrayNode _parseArray(Parser parser, _ArrayPayload payload, StyleStr style) {
       parser.consume();
     } else if (next == r'\end') {
       endRow();
-      // Drop a trailing empty single-cell row (\crcr behavior).
+      // Drop a trailing empty single-cell row (\crcr behavior). AMS
+      // environments keep the empty row if it's the only one, has a manual
+      // tag, or is an automatically numbered row explicitly ended with `\\`
+      // (KaTeX 0.18.6 / 0.18.8).
       final last = row.length == 1 ? row[0] : null;
+      final lastTag = (tags == null || tags.isEmpty) ? null : tags.last;
       if (row.length == 1 &&
           last is StylingNode &&
           last.body.length == 1 &&
           last.body[0] is OrdGroupNode &&
           (last.body[0] as OrdGroupNode).body.isEmpty &&
-          (body.length > 1 || !payload.emptySingleRow)) {
+          (body.length > 1 || !payload.emptySingleRow) &&
+          lastTag is! List &&
+          !((autoTag ?? false) && lastTag == true)) {
         body.removeLast();
       }
       if (hLinesBeforeRow.length < body.length + 1) {
@@ -472,11 +476,12 @@ ArrayNode _alignedHandler(EnvContext context, List<ParseNode> args) {
   final emptyGroup = OrdGroupNode(mode: context.mode, body: <ParseNode>[]);
   final arg0 = args.isNotEmpty ? args[0] : null;
   if (arg0 is OrdGroupNode) {
-    final txt = StringBuffer();
-    for (final node in arg0.body) {
-      txt.write(_assertTextord(node).text);
+    const message = 'Number of columns should be a positive integer';
+    final numColumns = assertCharacterGroup(arg0, message);
+    if (!RegExp(r'^[0-9]+$').hasMatch(numColumns) || int.parse(numColumns) < 1) {
+      throw ParseError(message);
     }
-    numMaths = int.parse(txt.toString());
+    numMaths = int.parse(numColumns);
     numCols = numMaths * 2;
   }
   final isAligned = numCols == 0;

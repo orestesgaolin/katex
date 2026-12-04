@@ -252,7 +252,7 @@ BoxNode _buildSqrt(SqrtNode group, Options options) {
     positionData: -toShift,
     children: [VListChild.elem(rootm)],
   );
-  final rootWrap = makeSpan([rootVList], classes: const ['root']);
+  final rootWrap = makeSpan([rootVList], classes: const ['katex-root']);
 
   // KaTeX wraps the index in a `.root` span whose CSS supplies the horizontal
   // kerning from `\r@@t`'s `\mkern 5mu` / `\mkern -10mu`:

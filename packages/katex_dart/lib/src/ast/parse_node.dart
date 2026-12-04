@@ -112,6 +112,28 @@ T assertNodeType<T extends ParseNode>(ParseNode node, String label) {
   throw ParseError('Expected node of type $label, but got ${node.type}');
 }
 
+/// Returns the string spelled out by a group of plain characters, throwing a
+/// [ParseError] with [errorMessage] if [group] holds anything else. With
+/// [allowSpaces], a literal space counts as a character; `~` and `\ ` do not.
+/// Mirrors KaTeX's `assertCharacterGroup` (0.18.4+).
+String assertCharacterGroup(
+  OrdGroupNode group,
+  String errorMessage, {
+  bool allowSpaces = false,
+}) {
+  final text = StringBuffer();
+  for (final node in group.body) {
+    if (node is TextOrdNode) {
+      text.write(node.text);
+    } else if (allowSpaces && node is SpacingNode && node.text == ' ') {
+      text.write(' ');
+    } else {
+      throw ParseError(errorMessage);
+    }
+  }
+  return text.toString();
+}
+
 /// Marker for the symbol-token parse nodes that correspond to KaTeX symbol
 /// `Group`s (`atom`, `accent-token`, `mathord`, `op-token`, `spacing`,
 /// `textord`). Mirrors KaTeX's `SymbolParseNode`. All carry a [text].
@@ -1312,6 +1334,20 @@ final class HboxNode extends ParseNode {
 
   @override
   String get type => 'hbox';
+}
+
+/// `reflectbox` — `\reflectbox{…}` (text-box argument) and
+/// `\mathreflectbox{…}` (math argument, used by `\mapsfrom`): the body is
+/// mirrored horizontally. Mirrors KaTeX's `reflectbox` parse node (0.18.7+).
+final class ReflectboxNode extends ParseNode {
+  /// Creates a reflectbox node.
+  const ReflectboxNode({required super.mode, required this.body, super.loc});
+
+  /// The mirrored argument.
+  final ParseNode body;
+
+  @override
+  String get type => 'reflectbox';
 }
 
 /// `enclose` — `\fbox`, `\boxed`, `\colorbox`, `\fcolorbox`, `\cancel`,

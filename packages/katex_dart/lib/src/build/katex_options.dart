@@ -51,7 +51,11 @@ class KatexOptions {
   final bool throwOnError;
 
   /// Strict / LaTeX-faithfulness mode, mirroring KaTeX's `strict`. One of a
-  /// [bool], or one of `"ignore"`/`"warn"`/`"error"`.
+  /// [bool], one of `"ignore"`/`"warn"`/`"error"`, or a `StrictFunction`
+  /// `(errorCode, errorMsg, token)` returning one of those. As in KaTeX 0.19,
+  /// missing character metrics are reported with the `symbolNotInFont` code,
+  /// and a function returning `null` warns; return `false`/`"ignore"` to
+  /// suppress a report.
   final Object strict;
 
   /// Minimum rule (bar) thickness in em, mirroring KaTeX's `minRuleThickness`.
@@ -79,6 +83,7 @@ class KatexOptions {
       style: displayMode ? Style.DISPLAY : Style.TEXT,
       maxSize: settings.maxSize,
       minRuleThickness: settings.minRuleThickness,
+      strict: settings.strict,
     );
     if (color != null) {
       options = options.withColor(color!);

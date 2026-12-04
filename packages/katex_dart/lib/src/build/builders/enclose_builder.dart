@@ -1,5 +1,5 @@
 /// Builder for the `enclose` group, porting the BOX-PRODUCING `htmlBuilder` of
-/// `reference/node_modules/katex/src/functions/enclose.ts` (KaTeX 0.17.0):
+/// `reference/node_modules/katex/src/functions/enclose.ts` (KaTeX 0.19.1):
 /// `\fbox`, `\boxed`, `\colorbox`, `\fcolorbox`, `\cancel`, `\bcancel`,
 /// `\xcancel`, `\sout`, `\angl`, `\phase`.
 ///

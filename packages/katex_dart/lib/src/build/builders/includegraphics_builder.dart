@@ -1,6 +1,6 @@
 /// Builder for `\includegraphics`, porting the BOX-PRODUCING `htmlBuilder` of
 /// `reference/node_modules/katex/src/functions/includegraphics.ts` (KaTeX
-/// 0.17.0).
+/// 0.19.1).
 ///
 /// KaTeX resolves the requested height (default `0.9em`), derives a depth from
 /// `totalheight` when given, and a width from `width` (natural / unconstrained

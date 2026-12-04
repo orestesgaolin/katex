@@ -389,10 +389,14 @@ class _SvgSerializer {
   void _writeSpan(SpanNode node) {
     final hasColor = node.color != null && node.color!.isNotEmpty;
     final classes = node.classes.isEmpty ? '' : ' class="${_escapeAttr(node.classes.join(' '))}"';
-    if (hasColor || classes.isNotEmpty) {
+    if (hasColor || classes.isNotEmpty || node.reflect) {
       _buf.write('<g');
       if (hasColor) {
         _buf.write(' fill="${_escapeAttr(node.color!)}"');
+      }
+      if (node.reflect) {
+        // scaleX(-1) about the span's horizontal center: x' = width - x.
+        _buf.write(' transform="matrix(-1,0,0,1,${_num(node.width * fontSize)},0)"');
       }
       _buf
         ..write(classes)

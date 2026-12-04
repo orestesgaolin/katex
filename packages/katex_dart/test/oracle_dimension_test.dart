@@ -10,16 +10,17 @@ library;
 //
 // For every entry in the shared gallery (`reference/gallery.json`) this test
 // runs the public `renderToBox` pipeline with the matching displayMode and
-// compares the ROOT box's height/depth (and width where the oracle provides a
-// non-null number) against KaTeX's own internal dimensions captured in
-// `reference/fixtures/metrics/<id>.json` (the `root` object).
+// compares the ROOT box's height/depth/width against KaTeX's own dimensions
+// captured in `reference/fixtures/metrics/<id>.json`.
 //
-// These oracle numbers are KaTeX's domTree height/depth/width in EM units —
+// Height/depth come from KaTeX's domTree (the `root` object) in EM units —
 // exactly the numbers our box tree must reproduce, font-rendering aside. The
-// root `width` is `null` for every gallery entry (KaTeX advances horizontal
-// lists via CSS, not explicit widths), so the width assertion is conditional
-// and currently never fires; it is kept so it activates automatically if a
-// future fixture records a non-null root width.
+// domTree root `width` is `null` (KaTeX advances horizontal lists via CSS, not
+// explicit widths), so the width oracle is the browser-measured `.katex`
+// element width (`pixelBox.width`) converted back to em: the fixtures are
+// rendered at 48px with KaTeX's `.katex { font-size: 1.21em }`. With KaTeX's
+// fonts loaded this agrees with our widths to ~0.001em, so it catches spacing,
+// kerning and italic-correction regressions that height/depth cannot.
 //
 // TOLERANCE (documented):
 //   An entry's dimension PASSES when it is within EITHER
@@ -34,9 +35,9 @@ library;
 //   NOT loosened to force passes.
 //
 // KNOWN-APPROX (excluded from the hard assertion, listed as follow-up):
-//   None. As of T-020 the `\sqrt` builder matches the oracle exactly, so the
-//   `_knownApprox` set is empty and every gallery entry (26/26) is hard-gated.
-//   The known-approx reporting machinery is retained for any future stub.
+//   Height/depth: none — every gallery entry is hard-gated.
+//   Width: see [_knownApproxWidth] (pre-existing width gaps found when the
+//   width oracle was added).
 // ---------------------------------------------------------------------------
 
 import 'dart:convert';
@@ -60,6 +61,23 @@ const double _absTol = 0.01;
 /// so `sqrt-x` and `sqrt-index-3-x` are hard-gated like the rest of the gallery
 /// (the dimension gate is 26/26).
 const Set<String> _knownApprox = <String>{};
+
+/// Gallery ids whose WIDTH is a known approximation (height/depth are still
+/// hard-gated). Found when the pixel-derived width oracle was added:
+///  * fractions are 0.24em narrow — KaTeX wraps `\frac` in two 0.12em
+///    `nulldelimiter` spans that the port does not emit;
+///  * `greek-alpha-beta` is 0.057em narrow — KaTeX adds each math-italic
+///    glyph's italic correction (β 0.0528em, α 0.0037em) as `margin-right`.
+const Set<String> _knownApproxWidth = <String>{
+  'frac-a-b',
+  'left-right-frac',
+  'mathreflectbox-frac',
+  'cases',
+  'greek-alpha-beta',
+};
+
+/// Pixels per em in the fixture screenshots: 48px host × KaTeX's 1.21em.
+const double _fixturePxPerEm = 48 * 1.21;
 
 /// Minimum fraction of *gated* (non-known-approx) entries that must pass for
 /// the suite to succeed. Empirically every gated entry passes (26/26), so the
@@ -125,6 +143,7 @@ void main() {
   final knownApproxRows = <String>[];
   var gatedTotal = 0;
   var gatedPass = 0;
+  var fullPass = 0;
 
   rows.add(
     'id                     dim    ours       oracle     %diff      PASS/FAIL',
@@ -154,14 +173,22 @@ void main() {
 
       double? num3(Object? v) => v == null ? null : (v as num).toDouble();
 
+      final pixelBox = fx['pixelBox'] as Map?;
+      final oracleWidth =
+          num3(oracleRoot['width']) ?? (pixelBox == null ? null : num3(pixelBox['width'])! / _fixturePxPerEm);
+
       final results = <_DimResult>[
         _DimResult('height', box.height, num3(oracleRoot['height'])),
         _DimResult('depth', box.depth, num3(oracleRoot['depth'])),
-        _DimResult('width', box.width, num3(oracleRoot['width'])),
+        _DimResult('width', box.width, oracleWidth),
       ];
 
       final isKnownApprox = _knownApprox.contains(id);
-      final entryPass = results.every((r) => r.pass);
+      if (results.every((r) => r.pass)) {
+        fullPass++;
+      }
+      bool gated(_DimResult r) => !(r.name == 'width' && _knownApproxWidth.contains(id));
+      final entryPass = results.where(gated).every((r) => r.pass);
 
       // Build printable rows (one line per applicable dimension).
       for (final r in results) {
@@ -177,7 +204,7 @@ void main() {
             '${(r.oracle?.toStringAsFixed(5) ?? 'null').padRight(10)} '
             '${r.pctStr.padRight(10)} '
             '${r.pass ? 'PASS' : 'FAIL'}'
-            '${isKnownApprox ? '  [KNOWN-APPROX]' : ''}';
+            '${isKnownApprox || !gated(r) ? '  [KNOWN-APPROX]' : ''}';
         if (isKnownApprox) {
           knownApproxRows.add(line);
         } else {
@@ -195,7 +222,7 @@ void main() {
       if (entryPass) {
         gatedPass++;
       } else {
-        for (final r in results) {
+        for (final r in results.where(gated)) {
           if (!r.pass) {
             gatedFailures.add(
               '$id.${r.name}: ours=${r.ours.toStringAsFixed(5)} '
@@ -211,7 +238,7 @@ void main() {
         isTrue,
         reason:
             'dimension mismatch for $id:\n'
-            '${results.where((r) => r.applicable).map((r) => '  ${r.name}: '
+            '${results.where((r) => r.applicable && gated(r)).map((r) => '  ${r.name}: '
                 'ours=${r.ours.toStringAsFixed(5)} oracle=${r.oracle} '
                 '(${r.pctStr}) ${r.pass ? "ok" : "OUT OF TOLERANCE"}').join('\n')}',
       );
@@ -241,7 +268,7 @@ void main() {
     );
     print(
       'DIMENSION PASS RATE (whole gallery, incl. known-approx as fail): '
-      '$gatedPass/$total',
+      '$fullPass/$total',
     );
     if (gatedFailures.isNotEmpty) {
       print('\nGATED FAILURES:');
@@ -249,12 +276,19 @@ void main() {
         print('  $f');
       }
     }
-    if (_knownApprox.isEmpty) {
+    if (_knownApprox.isEmpty && _knownApproxWidth.isEmpty) {
       print('FOLLOW-UP: none — all gallery entries are hard-gated.');
-    } else {
+    }
+    if (_knownApprox.isNotEmpty) {
       print(
         'FOLLOW-UP: ${_knownApprox.join(', ')} excluded from the hard gate '
         '(MVP approximation).',
+      );
+    }
+    if (_knownApproxWidth.isNotEmpty) {
+      print(
+        'FOLLOW-UP (width only): ${_knownApproxWidth.join(', ')} — missing '
+        'frac null-delimiters / math-italic corrections.',
       );
     }
   });

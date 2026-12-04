@@ -33,21 +33,21 @@
     },
     {
       "classes": [
-        "base"
+        "katex-base"
       ],
       "depth": 1.1,
       "height": 1.6,
-      "path": "root/0:katex/1:katex-html/0:base",
+      "path": "root/0:katex/1:katex-html/0:katex-base",
       "type": "Span",
       "width": null
     },
     {
       "classes": [
-        "strut"
+        "katex-strut"
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/0:katex/1:katex-html/0:base/0:strut",
+      "path": "root/0:katex/1:katex-html/0:katex-base/0:katex-strut",
       "type": "Span",
       "width": null
     },
@@ -57,7 +57,7 @@
       ],
       "depth": 1.1,
       "height": 1.6,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord",
       "type": "Span",
       "width": null
     },
@@ -67,7 +67,7 @@
       ],
       "depth": 1.1,
       "height": 1.6,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable",
       "type": "Span",
       "width": null
     },
@@ -77,7 +77,7 @@
       ],
       "depth": 1.1,
       "height": 1.6,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/0:col-align-r",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/0:col-align-r",
       "type": "Span",
       "width": null
     },
@@ -88,7 +88,7 @@
       ],
       "depth": 1.1,
       "height": 1.6,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2",
       "type": "Span",
       "width": null
     },
@@ -98,7 +98,7 @@
       ],
       "depth": 0.66,
       "height": 0.84,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/0:vlist-r",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/0:vlist-r",
       "type": "Span",
       "width": null
     },
@@ -108,7 +108,7 @@
       ],
       "depth": 0.66,
       "height": 0.84,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/0:vlist-r/0:vlist",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/0:vlist-r/0:vlist",
       "type": "Span",
       "width": null
     },
@@ -116,7 +116,7 @@
       "classes": [],
       "depth": 0.66,
       "height": 0.84,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span",
       "type": "Span",
       "width": null
     },
@@ -126,7 +126,7 @@
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/0:pstrut",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/0:pstrut",
       "type": "Span",
       "width": null
     },
@@ -134,7 +134,7 @@
       "classes": [],
       "depth": 0.66,
       "height": 0.84,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/1:DocumentFragment",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/1:DocumentFragment",
       "type": "DocumentFragment",
       "width": null
     },
@@ -144,7 +144,7 @@
       ],
       "depth": 0,
       "height": 0.43056,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/1:DocumentFragment/0:mord",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/1:DocumentFragment/0:mord",
       "type": "Span",
       "width": null
     },
@@ -155,7 +155,7 @@
       ],
       "depth": 0,
       "height": 0.43056,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/1:DocumentFragment/0:mord/0:mord.mathnormal",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/1:DocumentFragment/0:mord/0:mord.mathnormal",
       "type": "SymbolNode",
       "width": 0.52859
     },
@@ -163,7 +163,7 @@
       "classes": [],
       "depth": 0.36,
       "height": 0.84,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span",
       "type": "Span",
       "width": null
     },
@@ -173,7 +173,7 @@
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/0:pstrut",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/0:pstrut",
       "type": "Span",
       "width": null
     },
@@ -181,7 +181,7 @@
       "classes": [],
       "depth": 0.36,
       "height": 0.84,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/1:DocumentFragment",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/1:DocumentFragment",
       "type": "DocumentFragment",
       "width": null
     },
@@ -191,7 +191,7 @@
       ],
       "depth": 0,
       "height": 0.43056,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/1:DocumentFragment/0:mord",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/1:DocumentFragment/0:mord",
       "type": "Span",
       "width": null
     },
@@ -202,7 +202,7 @@
       ],
       "depth": 0,
       "height": 0.43056,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/1:DocumentFragment/0:mord/0:mord.mathnormal",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/1:DocumentFragment/0:mord/0:mord.mathnormal",
       "type": "SymbolNode",
       "width": 0.43276
     },
@@ -212,7 +212,7 @@
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/0:vlist-r/1:vlist-s",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/0:vlist-r/1:vlist-s",
       "type": "Span",
       "width": null
     },
@@ -220,7 +220,7 @@
       "classes": [],
       "depth": 0,
       "height": 0,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/0:vlist-r/1:vlist-s/0:SymbolNode",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/0:vlist-r/1:vlist-s/0:SymbolNode",
       "type": "SymbolNode",
       "width": 0
     },
@@ -230,7 +230,7 @@
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/1:vlist-r",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/1:vlist-r",
       "type": "Span",
       "width": null
     },
@@ -240,7 +240,7 @@
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/1:vlist-r/0:vlist",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/1:vlist-r/0:vlist",
       "type": "Span",
       "width": null
     },
@@ -248,7 +248,7 @@
       "classes": [],
       "depth": 0,
       "height": 0,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/1:vlist-r/0:vlist/0:Span",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/0:col-align-r/0:vlist-t.vlist-t2/1:vlist-r/0:vlist/0:Span",
       "type": "Span",
       "width": null
     },
@@ -258,7 +258,7 @@
       ],
       "depth": 1.1,
       "height": 1.6,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/1:col-align-l",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/1:col-align-l",
       "type": "Span",
       "width": null
     },
@@ -269,7 +269,7 @@
       ],
       "depth": 1.1,
       "height": 1.6,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2",
       "type": "Span",
       "width": null
     },
@@ -279,7 +279,7 @@
       ],
       "depth": 0.66,
       "height": 0.84,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r",
       "type": "Span",
       "width": null
     },
@@ -289,7 +289,7 @@
       ],
       "depth": 0.66,
       "height": 0.84,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist",
       "type": "Span",
       "width": null
     },
@@ -297,7 +297,7 @@
       "classes": [],
       "depth": 0.66,
       "height": 0.84,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span",
       "type": "Span",
       "width": null
     },
@@ -307,7 +307,7 @@
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/0:pstrut",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/0:pstrut",
       "type": "Span",
       "width": null
     },
@@ -315,7 +315,7 @@
       "classes": [],
       "depth": 0.66,
       "height": 0.84,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/1:DocumentFragment",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/1:DocumentFragment",
       "type": "DocumentFragment",
       "width": null
     },
@@ -325,7 +325,7 @@
       ],
       "depth": 0,
       "height": 0.69444,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/1:DocumentFragment/0:mord",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/1:DocumentFragment/0:mord",
       "type": "Span",
       "width": null
     },
@@ -335,7 +335,7 @@
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/1:DocumentFragment/0:mord/0:mord",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/1:DocumentFragment/0:mord/0:mord",
       "type": "Span",
       "width": null
     },
@@ -345,7 +345,7 @@
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/1:DocumentFragment/0:mord/1:mspace",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/1:DocumentFragment/0:mord/1:mspace",
       "type": "Span",
       "width": null
     },
@@ -355,7 +355,7 @@
       ],
       "depth": -0.13313,
       "height": 0.36687,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/1:DocumentFragment/0:mord/2:mrel",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/1:DocumentFragment/0:mord/2:mrel",
       "type": "SymbolNode",
       "width": 0.77778
     },
@@ -365,7 +365,7 @@
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/1:DocumentFragment/0:mord/3:mspace",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/1:DocumentFragment/0:mord/3:mspace",
       "type": "Span",
       "width": null
     },
@@ -376,7 +376,7 @@
       ],
       "depth": 0,
       "height": 0.69444,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/1:DocumentFragment/0:mord/4:mord.mathnormal",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/1:DocumentFragment/0:mord/4:mord.mathnormal",
       "type": "SymbolNode",
       "width": 0.42917
     },
@@ -384,7 +384,7 @@
       "classes": [],
       "depth": 0.36,
       "height": 0.84,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span",
       "type": "Span",
       "width": null
     },
@@ -394,7 +394,7 @@
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/0:pstrut",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/0:pstrut",
       "type": "Span",
       "width": null
     },
@@ -402,7 +402,7 @@
       "classes": [],
       "depth": 0.36,
       "height": 0.84,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/1:DocumentFragment",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/1:DocumentFragment",
       "type": "DocumentFragment",
       "width": null
     },
@@ -412,7 +412,7 @@
       ],
       "depth": 0,
       "height": 0.69444,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/1:DocumentFragment/0:mord",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/1:DocumentFragment/0:mord",
       "type": "Span",
       "width": null
     },
@@ -422,7 +422,7 @@
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/1:DocumentFragment/0:mord/0:mord",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/1:DocumentFragment/0:mord/0:mord",
       "type": "Span",
       "width": null
     },
@@ -432,7 +432,7 @@
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/1:DocumentFragment/0:mord/1:mspace",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/1:DocumentFragment/0:mord/1:mspace",
       "type": "Span",
       "width": null
     },
@@ -442,7 +442,7 @@
       ],
       "depth": -0.13313,
       "height": 0.36687,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/1:DocumentFragment/0:mord/2:mrel",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/1:DocumentFragment/0:mord/2:mrel",
       "type": "SymbolNode",
       "width": 0.77778
     },
@@ -452,7 +452,7 @@
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/1:DocumentFragment/0:mord/3:mspace",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/1:DocumentFragment/0:mord/3:mspace",
       "type": "Span",
       "width": null
     },
@@ -463,7 +463,7 @@
       ],
       "depth": 0,
       "height": 0.69444,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/1:DocumentFragment/0:mord/4:mord.mathnormal",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/1:DocumentFragment/0:mord/4:mord.mathnormal",
       "type": "SymbolNode",
       "width": 0.52049
     },
@@ -473,7 +473,7 @@
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/1:vlist-s",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/1:vlist-s",
       "type": "Span",
       "width": null
     },
@@ -481,7 +481,7 @@
       "classes": [],
       "depth": 0,
       "height": 0,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/1:vlist-s/0:SymbolNode",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/0:vlist-r/1:vlist-s/0:SymbolNode",
       "type": "SymbolNode",
       "width": 0
     },
@@ -491,7 +491,7 @@
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/1:vlist-r",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/1:vlist-r",
       "type": "Span",
       "width": null
     },
@@ -501,7 +501,7 @@
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/1:vlist-r/0:vlist",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/1:vlist-r/0:vlist",
       "type": "Span",
       "width": null
     },
@@ -509,7 +509,7 @@
       "classes": [],
       "depth": 0,
       "height": 0,
-      "path": "root/0:katex/1:katex-html/0:base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/1:vlist-r/0:vlist/0:Span",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mord/0:mtable/1:col-align-l/0:vlist-t.vlist-t2/1:vlist-r/0:vlist/0:Span",
       "type": "Span",
       "width": null
     }
@@ -518,10 +518,10 @@
   "dpr": 2,
   "fallback": false,
   "id": "aligned",
-  "katexVersion": "0.17.0",
+  "katexVersion": "0.19.1",
   "pixelBox": {
     "height": 156.813,
-    "width": 123.109
+    "width": 138.375
   },
   "root": {
     "classes": [

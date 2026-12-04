@@ -155,9 +155,22 @@ function extractMetrics(tex, displayMode) {
 // the screenshot). Inlining applies all rules reliably and lets fonts load offline.
 async function loadKatexCss() {
   let css = await readFile(CSS_PATH, "utf8");
-  // KaTeX font URLs look like: url(fonts/KaTeX_Main-Regular.woff2)
-  const fontsBase = `file://${FONTS_DIR}/`;
-  css = css.replace(/url\(\s*(['"]?)fonts\//g, (_m, q) => `url(${q}${fontsBase}`);
+  // KaTeX font sources look like:
+  //   src:url(fonts/KaTeX_Main-Regular.woff2) format("woff2"),url(…woff) …,url(…ttf) …
+  // Headless Chromium refuses file:// subresources from a setContent page
+  // ("Not allowed to load local resource"), which silently falls back to system
+  // fonts. Embed each face's woff2 as a data: URL instead, so fonts always load.
+  const srcRe = /src:url\(\s*['"]?fonts\/([^'")]+?)\.woff2['"]?\s*\)\s*format\(["']woff2["']\)[^;}]*/g;
+  const names = [...css.matchAll(srcRe)].map((m) => m[1]);
+  const dataUrls = new Map();
+  for (const name of new Set(names)) {
+    const bytes = await readFile(join(FONTS_DIR, `${name}.woff2`));
+    dataUrls.set(name, `data:font/woff2;base64,${bytes.toString("base64")}`);
+  }
+  css = css.replace(srcRe, (_m, name) => `src:url(${dataUrls.get(name)}) format("woff2")`);
+  if (/url\(\s*['"]?fonts\//.test(css)) {
+    throw new Error("KaTeX CSS still references relative font URLs after embedding.");
+  }
   return css;
 }
 

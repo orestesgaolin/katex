@@ -13,6 +13,7 @@ library;
 import 'package:katex_dart/src/ast/parse_node.dart';
 import 'package:katex_dart/src/environments/environment_spec.dart';
 import 'package:katex_dart/src/functions/function_spec.dart';
+import 'package:katex_dart/src/font/font_metrics.dart' show supportedCodepoint;
 import 'package:katex_dart/src/functions/functions.dart' as fns;
 import 'package:katex_dart/src/parse/lexer.dart';
 import 'package:katex_dart/src/parse/macro_expander.dart';
@@ -460,7 +461,13 @@ class Parser {
               )
             : null;
       case ArgType.raw:
+        // Skip spaces and comments up to the opening brace while % is still a
+        // comment, then read % literally inside the argument (KaTeX 0.19.1).
+        gullet.consumeSpaces();
+        final percentCatcode = gullet.lexer.catcodes['%'];
+        gullet.lexer.setCatcode('%', 12); // other character
         final token = parseStringGroup(optional);
+        _restoreCatcode('%', percentCatcode);
         return token != null ? RawNode(mode: Mode.text, string: token.text) : null;
       case ArgType.primitive:
         if (optional) {
@@ -473,6 +480,16 @@ class Parser {
         return group;
       case null:
         return parseArgumentGroup(optional, null);
+    }
+  }
+
+  /// Restores [char]'s catcode to [code] (removing it when it had none), so
+  /// nested catcode changes unwind to the caller's state.
+  void _restoreCatcode(String char, int? code) {
+    if (code == null) {
+      gullet.lexer.catcodes.remove(char);
+    } else {
+      gullet.lexer.setCatcode(char, code);
     }
   }
 
@@ -504,13 +521,14 @@ class Parser {
   /// escaped specials pass through. Port of KaTeX's `parseUrlGroup`. Returns a
   /// [RawNode] carrying the resolved URL string.
   ParseNode? parseUrlGroup(bool optional) {
+    final percentCatcode = gullet.lexer.catcodes['%'];
+    final tildeCatcode = gullet.lexer.catcodes['~'];
     gullet.lexer
       ..setCatcode('%', 13) // active character
       ..setCatcode('~', 12); // other character
     final res = parseStringGroup(optional);
-    gullet.lexer
-      ..setCatcode('%', 14) // comment character
-      ..setCatcode('~', 13); // active character
+    _restoreCatcode('%', percentCatcode);
+    _restoreCatcode('~', tildeCatcode);
     if (res == null) {
       return null;
     }
@@ -746,6 +764,22 @@ class Parser {
       final loc = SourceLocation.range(nucleus.loc, nucleus.loc);
       symbol = _symbolNode(group, text, loc);
     } else if (text.isNotEmpty && text.codeUnitAt(0) >= 0x80) {
+      if (settings.strict != false) {
+        final code = text.codeUnitAt(0);
+        if (!supportedCodepoint(code)) {
+          settings.reportNonstrict(
+            'unknownSymbol',
+            'Unrecognized Unicode character "${text[0]}" ($code)',
+            nucleus,
+          );
+        } else if (mode == Mode.math) {
+          settings.reportNonstrict(
+            'unicodeTextInMathMode',
+            'Unicode text character "${text[0]}" used in math mode',
+            nucleus,
+          );
+        }
+      }
       // Non-ASCII: render as text-mode textord (KaTeX behavior).
       symbol = TextOrdNode(
         mode: Mode.text,

@@ -37,7 +37,7 @@ dart run katex_dart --display "\int_0^1 x^2\,dx" -o integral.svg
 (`BoxNode`: `GlyphNode`, `HBox`, `VList`, `RuleNode`, `SpanNode`, `SvgPathNode`) is the primary
 public model — both the SVG serializer and the separate [`katex`](https://pub.dev/packages/katex)
 Flutter painter are pure consumers of it. Box dimensions are verified against original KaTeX
-(pinned 0.17.0).
+(pinned 0.19.1).
 
 ## Status
 

@@ -1,0 +1,3 @@
+tags:
+  golden:
+    # Self-captured on macOS; pixel output differs across platforms (T-053).

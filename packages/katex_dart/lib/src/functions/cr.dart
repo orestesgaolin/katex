@@ -1,5 +1,5 @@
 /// Parser handler for `\\` and `\cr`, ported from
-/// `reference/node_modules/katex/src/functions/cr.ts` (pinned KaTeX 0.17.0).
+/// `reference/node_modules/katex/src/functions/cr.ts` (pinned KaTeX 0.19.1).
 ///
 /// `\\` / `\cr` produce a [CrNode] carrying an optional size argument (`\\[1em]`)
 /// and a `newLine` flag. Inside array/matrix/aligned environments the

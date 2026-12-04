@@ -1,0 +1,228 @@
+{
+  "boxCount": 20,
+  "boxes": [
+    {
+      "classes": [
+        "katex"
+      ],
+      "depth": 0.011,
+      "height": 0.69444,
+      "path": "root",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "katex-html"
+      ],
+      "depth": 0.011,
+      "height": 0.69444,
+      "path": "root/1:katex-html",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "katex-base"
+      ],
+      "depth": 0.011,
+      "height": 0.511,
+      "path": "root/1:katex-html/0:katex-base",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "katex-strut"
+      ],
+      "depth": 0,
+      "height": 0,
+      "path": "root/1:katex-html/0:katex-base/0:katex-strut",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "mord",
+        "mathnormal"
+      ],
+      "depth": 0,
+      "height": 0.43056,
+      "path": "root/1:katex-html/0:katex-base/1:mord.mathnormal",
+      "type": "SymbolNode",
+      "width": 0.52859
+    },
+    {
+      "classes": [
+        "mspace"
+      ],
+      "depth": 0,
+      "height": 0,
+      "path": "root/1:katex-html/0:katex-base/2:mspace",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "mrel"
+      ],
+      "depth": 0.011,
+      "height": 0.511,
+      "path": "root/1:katex-html/0:katex-base/3:mrel",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "mord",
+        "reflectbox"
+      ],
+      "depth": 0.011,
+      "height": 0.511,
+      "path": "root/1:katex-html/0:katex-base/3:mrel/0:mord.reflectbox",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "mord"
+      ],
+      "depth": 0.011,
+      "height": 0.511,
+      "path": "root/1:katex-html/0:katex-base/3:mrel/0:mord.reflectbox/0:mord",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "mrel"
+      ],
+      "depth": 0.011,
+      "height": 0.511,
+      "path": "root/1:katex-html/0:katex-base/3:mrel/0:mord.reflectbox/0:mord/0:mrel",
+      "type": "SymbolNode",
+      "width": 1
+    },
+    {
+      "classes": [
+        "mspace"
+      ],
+      "depth": 0,
+      "height": 0,
+      "path": "root/1:katex-html/0:katex-base/4:mspace",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "katex-base"
+      ],
+      "depth": 0.011,
+      "height": 0.69444,
+      "path": "root/1:katex-html/1:katex-base",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "katex-strut"
+      ],
+      "depth": 0,
+      "height": 0,
+      "path": "root/1:katex-html/1:katex-base/0:katex-strut",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "mord",
+        "mathnormal"
+      ],
+      "depth": 0,
+      "height": 0.69444,
+      "path": "root/1:katex-html/1:katex-base/1:mord.mathnormal",
+      "type": "SymbolNode",
+      "width": 0.42917
+    },
+    {
+      "classes": [
+        "mspace"
+      ],
+      "depth": 0,
+      "height": 0,
+      "path": "root/1:katex-html/1:katex-base/2:mspace",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "mrel"
+      ],
+      "depth": 0.011,
+      "height": 0.511,
+      "path": "root/1:katex-html/1:katex-base/3:mrel",
+      "type": "SymbolNode",
+      "width": 1
+    },
+    {
+      "classes": [
+        "mspace"
+      ],
+      "depth": 0,
+      "height": 0,
+      "path": "root/1:katex-html/1:katex-base/4:mspace",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "katex-base"
+      ],
+      "depth": 0,
+      "height": 0.43056,
+      "path": "root/1:katex-html/2:katex-base",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "katex-strut"
+      ],
+      "depth": 0,
+      "height": 0,
+      "path": "root/1:katex-html/2:katex-base/0:katex-strut",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "mord",
+        "mathnormal"
+      ],
+      "depth": 0,
+      "height": 0.43056,
+      "path": "root/1:katex-html/2:katex-base/1:mord.mathnormal",
+      "type": "SymbolNode",
+      "width": 0.43276
+    }
+  ],
+  "displayMode": false,
+  "dpr": 2,
+  "fallback": false,
+  "id": "mapsfrom",
+  "katexVersion": "0.19.1",
+  "pixelBox": {
+    "height": 68,
+    "width": 261.5
+  },
+  "root": {
+    "classes": [
+      "katex"
+    ],
+    "depth": 0.011,
+    "height": 0.69444,
+    "type": "Span",
+    "width": null
+  },
+  "tex": "a \\mapsfrom b \\mapsto c"
+}

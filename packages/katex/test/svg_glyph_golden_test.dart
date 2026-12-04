@@ -20,6 +20,7 @@
 //
 // ignore_for_file: avoid_print
 @TestOn('vm')
+@Tags(['golden'])
 library;
 
 import 'dart:io';

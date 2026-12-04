@@ -23,32 +23,32 @@
     },
     {
       "classes": [
-        "base"
+        "katex-base"
       ],
       "depth": 0,
       "height": 0.63056,
-      "path": "root/1:katex-html/0:base",
+      "path": "root/1:katex-html/0:katex-base",
       "type": "Span",
       "width": null
     },
     {
       "classes": [
-        "strut"
+        "katex-strut"
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/1:katex-html/0:base/0:strut",
+      "path": "root/1:katex-html/0:katex-base/0:katex-strut",
       "type": "Span",
       "width": null
     },
     {
       "classes": [
         "mord",
-        "overline"
+        "katex-overline"
       ],
       "depth": 0,
       "height": 0.63056,
-      "path": "root/1:katex-html/0:base/1:mord.overline",
+      "path": "root/1:katex-html/0:katex-base/1:mord.katex-overline",
       "type": "Span",
       "width": null
     },
@@ -58,7 +58,7 @@
       ],
       "depth": 0,
       "height": 0.63056,
-      "path": "root/1:katex-html/0:base/1:mord.overline/0:vlist-t",
+      "path": "root/1:katex-html/0:katex-base/1:mord.katex-overline/0:vlist-t",
       "type": "Span",
       "width": null
     },
@@ -68,7 +68,7 @@
       ],
       "depth": 0,
       "height": 0.43056,
-      "path": "root/1:katex-html/0:base/1:mord.overline/0:vlist-t/0:vlist-r",
+      "path": "root/1:katex-html/0:katex-base/1:mord.katex-overline/0:vlist-t/0:vlist-r",
       "type": "Span",
       "width": null
     },
@@ -78,7 +78,7 @@
       ],
       "depth": 0,
       "height": 0.43056,
-      "path": "root/1:katex-html/0:base/1:mord.overline/0:vlist-t/0:vlist-r/0:vlist",
+      "path": "root/1:katex-html/0:katex-base/1:mord.katex-overline/0:vlist-t/0:vlist-r/0:vlist",
       "type": "Span",
       "width": null
     },
@@ -86,7 +86,7 @@
       "classes": [],
       "depth": 0,
       "height": 0.43056,
-      "path": "root/1:katex-html/0:base/1:mord.overline/0:vlist-t/0:vlist-r/0:vlist/0:Span",
+      "path": "root/1:katex-html/0:katex-base/1:mord.katex-overline/0:vlist-t/0:vlist-r/0:vlist/0:Span",
       "type": "Span",
       "width": null
     },
@@ -96,7 +96,7 @@
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/1:katex-html/0:base/1:mord.overline/0:vlist-t/0:vlist-r/0:vlist/0:Span/0:pstrut",
+      "path": "root/1:katex-html/0:katex-base/1:mord.katex-overline/0:vlist-t/0:vlist-r/0:vlist/0:Span/0:pstrut",
       "type": "Span",
       "width": null
     },
@@ -106,7 +106,7 @@
       ],
       "depth": 0,
       "height": 0.43056,
-      "path": "root/1:katex-html/0:base/1:mord.overline/0:vlist-t/0:vlist-r/0:vlist/0:Span/1:mord",
+      "path": "root/1:katex-html/0:katex-base/1:mord.katex-overline/0:vlist-t/0:vlist-r/0:vlist/0:Span/1:mord",
       "type": "Span",
       "width": null
     },
@@ -117,7 +117,7 @@
       ],
       "depth": 0,
       "height": 0.43056,
-      "path": "root/1:katex-html/0:base/1:mord.overline/0:vlist-t/0:vlist-r/0:vlist/0:Span/1:mord/0:mord.mathnormal",
+      "path": "root/1:katex-html/0:katex-base/1:mord.katex-overline/0:vlist-t/0:vlist-r/0:vlist/0:Span/1:mord/0:mord.mathnormal",
       "type": "SymbolNode",
       "width": 0.57153
     },
@@ -125,7 +125,7 @@
       "classes": [],
       "depth": 0,
       "height": 0.04,
-      "path": "root/1:katex-html/0:base/1:mord.overline/0:vlist-t/0:vlist-r/0:vlist/1:Span",
+      "path": "root/1:katex-html/0:katex-base/1:mord.katex-overline/0:vlist-t/0:vlist-r/0:vlist/1:Span",
       "type": "Span",
       "width": null
     },
@@ -135,7 +135,7 @@
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/1:katex-html/0:base/1:mord.overline/0:vlist-t/0:vlist-r/0:vlist/1:Span/0:pstrut",
+      "path": "root/1:katex-html/0:katex-base/1:mord.katex-overline/0:vlist-t/0:vlist-r/0:vlist/1:Span/0:pstrut",
       "type": "Span",
       "width": null
     },
@@ -145,7 +145,7 @@
       ],
       "depth": 0,
       "height": 0.04,
-      "path": "root/1:katex-html/0:base/1:mord.overline/0:vlist-t/0:vlist-r/0:vlist/1:Span/1:overline-line",
+      "path": "root/1:katex-html/0:katex-base/1:mord.katex-overline/0:vlist-t/0:vlist-r/0:vlist/1:Span/1:overline-line",
       "type": "Span",
       "width": null
     }
@@ -154,10 +154,10 @@
   "dpr": 2,
   "fallback": false,
   "id": "overline-x",
-  "katexVersion": "0.17.0",
+  "katexVersion": "0.19.1",
   "pixelBox": {
-    "height": 65,
-    "width": 25.781
+    "height": 68,
+    "width": 33.234
   },
   "root": {
     "classes": [

@@ -5,7 +5,7 @@ renders a shared test gallery with the **original, version-pinned KaTeX** (JavaS
 and emits the fixtures every Dart test is measured against — both numerically
 (box-tree metrics) and visually (reference PNGs).
 
-The KaTeX version is pinned in [`pin.json`](./pin.json) (currently **0.17.0**) and is the
+The KaTeX version is pinned in [`pin.json`](./pin.json) (currently **0.19.1**) and is the
 single source of truth all fixtures are generated from.
 
 ## Layout
@@ -54,8 +54,9 @@ KaTeX's `renderToString(tex, { displayMode, throwOnError: true })` markup, dropp
 minimal HTML page, rendered in **headless Chromium (puppeteer)** at a fixed
 `devicePixelRatio` of **2**, and screenshotted at the `.katex` element's bounding box.
 KaTeX's CSS is **inlined** into the page (see note below) and its `@font-face` rules are
-rewritten to load the bundled fonts from `node_modules/katex/dist/fonts/` directly — so
-rendering is offline and uses the exact KaTeX fonts, not a browser fallback.
+rewritten to embed the bundled `woff2` fonts from `node_modules/katex/dist/fonts/` as
+`data:` URLs — so rendering is offline and uses the exact KaTeX fonts, not a browser
+fallback.
 
 These PNGs are the golden images for the SVG pixel-diff tests (`packages/katex`) and the
 Flutter `matchesGoldenFile` tests (`packages/katex_flutter`).
@@ -97,7 +98,7 @@ metrics source. The harness:
 **Fallback (documented):** if `__renderToDomTree` were ever unavailable in the installed
 KaTeX, the harness still emits a metrics file marked `fallback: true` containing the live
 DOM `pixelBox` (from `getBoundingClientRect()` on `.katex`) as the degraded signal. With
-KaTeX 0.17.0 the primary path is used (`fallback: false`) and `pixelBox` is included
+KaTeX 0.19.1 the primary path is used (`fallback: false`) and `pixelBox` is included
 alongside it as a sanity cross-check.
 
 ### Implementation note: CSS is inlined, not linked
@@ -107,3 +108,15 @@ The page inlines KaTeX's CSS into a `<style>` tag rather than referencing it via
 reports as loaded but its rules silently fail to apply — which left the `.katex-mathml`
 hide rule inactive and leaked the invisible MathML text into the screenshots. Inlining
 the CSS applies all rules reliably and keeps font loading offline.
+
+### Implementation note: fonts are embedded as `data:` URLs
+
+Fonts must not be referenced as `file://` URLs either: a `setContent` page has an
+`about:blank` origin, and current headless Chromium refuses its `file://` subresources
+("Not allowed to load local resource"). The failure is silent — `document.fonts.ready`
+still resolves and every glyph falls back to a system font — so the PNGs and `pixelBox`
+widths come out wrong while the em metrics (computed by KaTeX itself) stay correct. The
+harness therefore embeds each face's `woff2` as a `data:` URL and throws if any relative
+`fonts/` URL survives the rewrite. A quick check that fonts loaded: `pixelBox.width`
+divided by 58.08 (48px × 1.21em) matches the Dart box width to ~0.001em, which
+`packages/katex_dart/test/oracle_dimension_test.dart` asserts.
