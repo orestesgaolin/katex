@@ -1,0 +1,340 @@
+{
+  "boxCount": 31,
+  "boxes": [
+    {
+      "classes": [
+        "katex"
+      ],
+      "depth": 0.345,
+      "height": 0.69539,
+      "path": "root",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "katex-html"
+      ],
+      "depth": 0.345,
+      "height": 0.69539,
+      "path": "root/1:katex-html",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "katex-base"
+      ],
+      "depth": 0.345,
+      "height": 0.69539,
+      "path": "root/1:katex-html/0:katex-base",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "katex-strut"
+      ],
+      "depth": 0,
+      "height": 0,
+      "path": "root/1:katex-html/0:katex-base/0:katex-strut",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "mord",
+        "reflectbox"
+      ],
+      "depth": 0.345,
+      "height": 0.69539,
+      "path": "root/1:katex-html/0:katex-base/1:mord.reflectbox",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "mord"
+      ],
+      "depth": 0.345,
+      "height": 0.69539,
+      "path": "root/1:katex-html/0:katex-base/1:mord.reflectbox/0:mord",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "mord"
+      ],
+      "depth": 0.345,
+      "height": 0.69539,
+      "path": "root/1:katex-html/0:katex-base/1:mord.reflectbox/0:mord/0:mord",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "mopen",
+        "nulldelimiter"
+      ],
+      "depth": 0,
+      "height": 0,
+      "path": "root/1:katex-html/0:katex-base/1:mord.reflectbox/0:mord/0:mord/0:mopen.nulldelimiter",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "mfrac"
+      ],
+      "depth": 0.345,
+      "height": 0.69539,
+      "path": "root/1:katex-html/0:katex-base/1:mord.reflectbox/0:mord/0:mord/1:mfrac",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "vlist-t",
+        "vlist-t2"
+      ],
+      "depth": 0.345,
+      "height": 0.69539,
+      "path": "root/1:katex-html/0:katex-base/1:mord.reflectbox/0:mord/0:mord/1:mfrac/0:vlist-t.vlist-t2",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "vlist-r"
+      ],
+      "depth": 0,
+      "height": 0.48611,
+      "path": "root/1:katex-html/0:katex-base/1:mord.reflectbox/0:mord/0:mord/1:mfrac/0:vlist-t.vlist-t2/0:vlist-r",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "vlist"
+      ],
+      "depth": 0,
+      "height": 0.48611,
+      "path": "root/1:katex-html/0:katex-base/1:mord.reflectbox/0:mord/0:mord/1:mfrac/0:vlist-t.vlist-t2/0:vlist-r/0:vlist",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [],
+      "depth": 0,
+      "height": 0.48611,
+      "path": "root/1:katex-html/0:katex-base/1:mord.reflectbox/0:mord/0:mord/1:mfrac/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "pstrut"
+      ],
+      "depth": 0,
+      "height": 0,
+      "path": "root/1:katex-html/0:katex-base/1:mord.reflectbox/0:mord/0:mord/1:mfrac/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/0:pstrut",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "katex-sizing",
+        "reset-size6",
+        "size3",
+        "mtight"
+      ],
+      "depth": 0,
+      "height": 0.48611,
+      "path": "root/1:katex-html/0:katex-base/1:mord.reflectbox/0:mord/0:mord/1:mfrac/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/1:katex-sizing.reset-size6.size3.mtight",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "mord",
+        "mtight"
+      ],
+      "depth": 0,
+      "height": 0.69444,
+      "path": "root/1:katex-html/0:katex-base/1:mord.reflectbox/0:mord/0:mord/1:mfrac/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/1:katex-sizing.reset-size6.size3.mtight/0:mord.mtight",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "mord",
+        "mathnormal",
+        "mtight"
+      ],
+      "depth": 0,
+      "height": 0.69444,
+      "path": "root/1:katex-html/0:katex-base/1:mord.reflectbox/0:mord/0:mord/1:mfrac/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/1:katex-sizing.reset-size6.size3.mtight/0:mord.mtight/0:mord.mathnormal.mtight",
+      "type": "SymbolNode",
+      "width": 0.42917
+    },
+    {
+      "classes": [],
+      "depth": 0,
+      "height": 0.04,
+      "path": "root/1:katex-html/0:katex-base/1:mord.reflectbox/0:mord/0:mord/1:mfrac/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "pstrut"
+      ],
+      "depth": 0,
+      "height": 0,
+      "path": "root/1:katex-html/0:katex-base/1:mord.reflectbox/0:mord/0:mord/1:mfrac/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/0:pstrut",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "frac-line"
+      ],
+      "depth": 0,
+      "height": 0.04,
+      "path": "root/1:katex-html/0:katex-base/1:mord.reflectbox/0:mord/0:mord/1:mfrac/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/1:frac-line",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [],
+      "depth": 0,
+      "height": 0.30139,
+      "path": "root/1:katex-html/0:katex-base/1:mord.reflectbox/0:mord/0:mord/1:mfrac/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/2:Span",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "pstrut"
+      ],
+      "depth": 0,
+      "height": 0,
+      "path": "root/1:katex-html/0:katex-base/1:mord.reflectbox/0:mord/0:mord/1:mfrac/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/2:Span/0:pstrut",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "katex-sizing",
+        "reset-size6",
+        "size3",
+        "mtight"
+      ],
+      "depth": 0,
+      "height": 0.30139,
+      "path": "root/1:katex-html/0:katex-base/1:mord.reflectbox/0:mord/0:mord/1:mfrac/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/2:Span/1:katex-sizing.reset-size6.size3.mtight",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "mord",
+        "mtight"
+      ],
+      "depth": 0,
+      "height": 0.43056,
+      "path": "root/1:katex-html/0:katex-base/1:mord.reflectbox/0:mord/0:mord/1:mfrac/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/2:Span/1:katex-sizing.reset-size6.size3.mtight/0:mord.mtight",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "mord",
+        "mathnormal",
+        "mtight"
+      ],
+      "depth": 0,
+      "height": 0.43056,
+      "path": "root/1:katex-html/0:katex-base/1:mord.reflectbox/0:mord/0:mord/1:mfrac/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/2:Span/1:katex-sizing.reset-size6.size3.mtight/0:mord.mtight/0:mord.mathnormal.mtight",
+      "type": "SymbolNode",
+      "width": 0.52859
+    },
+    {
+      "classes": [
+        "vlist-s"
+      ],
+      "depth": 0,
+      "height": 0,
+      "path": "root/1:katex-html/0:katex-base/1:mord.reflectbox/0:mord/0:mord/1:mfrac/0:vlist-t.vlist-t2/0:vlist-r/1:vlist-s",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [],
+      "depth": 0,
+      "height": 0,
+      "path": "root/1:katex-html/0:katex-base/1:mord.reflectbox/0:mord/0:mord/1:mfrac/0:vlist-t.vlist-t2/0:vlist-r/1:vlist-s/0:SymbolNode",
+      "type": "SymbolNode",
+      "width": 0
+    },
+    {
+      "classes": [
+        "vlist-r"
+      ],
+      "depth": 0,
+      "height": 0,
+      "path": "root/1:katex-html/0:katex-base/1:mord.reflectbox/0:mord/0:mord/1:mfrac/0:vlist-t.vlist-t2/1:vlist-r",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "vlist"
+      ],
+      "depth": 0,
+      "height": 0,
+      "path": "root/1:katex-html/0:katex-base/1:mord.reflectbox/0:mord/0:mord/1:mfrac/0:vlist-t.vlist-t2/1:vlist-r/0:vlist",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [],
+      "depth": 0,
+      "height": 0,
+      "path": "root/1:katex-html/0:katex-base/1:mord.reflectbox/0:mord/0:mord/1:mfrac/0:vlist-t.vlist-t2/1:vlist-r/0:vlist/0:Span",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "mclose",
+        "nulldelimiter"
+      ],
+      "depth": 0,
+      "height": 0,
+      "path": "root/1:katex-html/0:katex-base/1:mord.reflectbox/0:mord/0:mord/2:mclose.nulldelimiter",
+      "type": "Span",
+      "width": null
+    }
+  ],
+  "displayMode": false,
+  "dpr": 2,
+  "fallback": false,
+  "id": "mathreflectbox-frac",
+  "katexVersion": "0.19.1",
+  "pixelBox": {
+    "height": 68,
+    "width": 35.453
+  },
+  "root": {
+    "classes": [
+      "katex"
+    ],
+    "depth": 0.345,
+    "height": 0.69539,
+    "type": "Span",
+    "width": null
+  },
+  "tex": "\\mathreflectbox{\\frac{a}{b}}"
+}

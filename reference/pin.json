@@ -1,4 +1,4 @@
 {
-  "katex": "0.17.0",
+  "katex": "0.19.1",
   "note": "Resolved/verified by T-002 after `npm install`. This is the single source of truth for the KaTeX version all fixtures are generated from."
 }

@@ -1,0 +1,105 @@
+{
+  "boxCount": 8,
+  "boxes": [
+    {
+      "classes": [
+        "katex"
+      ],
+      "depth": 0,
+      "height": 0.69444,
+      "path": "root",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "katex-html"
+      ],
+      "depth": 0,
+      "height": 0.69444,
+      "path": "root/1:katex-html",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "katex-base"
+      ],
+      "depth": 0,
+      "height": 0.69444,
+      "path": "root/1:katex-html/0:katex-base",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "katex-strut"
+      ],
+      "depth": 0,
+      "height": 0,
+      "path": "root/1:katex-html/0:katex-base/0:katex-strut",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "mord",
+        "reflectbox"
+      ],
+      "depth": 0,
+      "height": 0.69444,
+      "path": "root/1:katex-html/0:katex-base/1:mord.reflectbox",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [],
+      "depth": 0,
+      "height": 0.69444,
+      "path": "root/1:katex-html/0:katex-base/1:mord.reflectbox/0:DocumentFragment",
+      "type": "DocumentFragment",
+      "width": null
+    },
+    {
+      "classes": [
+        "mord"
+      ],
+      "depth": 0,
+      "height": 0.69444,
+      "path": "root/1:katex-html/0:katex-base/1:mord.reflectbox/0:DocumentFragment/0:mord",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "mord",
+        "",
+        ""
+      ],
+      "depth": 0,
+      "height": 0.69444,
+      "path": "root/1:katex-html/0:katex-base/1:mord.reflectbox/0:DocumentFragment/0:mord/0:mord..",
+      "type": "SymbolNode",
+      "width": 0.5
+    }
+  ],
+  "displayMode": false,
+  "dpr": 2,
+  "fallback": false,
+  "id": "reflectbox-text",
+  "katexVersion": "0.19.1",
+  "pixelBox": {
+    "height": 68,
+    "width": 87.125
+  },
+  "root": {
+    "classes": [
+      "katex"
+    ],
+    "depth": 0,
+    "height": 0.69444,
+    "type": "Span",
+    "width": null
+  },
+  "tex": "\\reflectbox{abc}"
+}

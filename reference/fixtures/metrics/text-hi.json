@@ -23,21 +23,21 @@
     },
     {
       "classes": [
-        "base"
+        "katex-base"
       ],
       "depth": 0,
       "height": 0.69444,
-      "path": "root/1:katex-html/0:base",
+      "path": "root/1:katex-html/0:katex-base",
       "type": "Span",
       "width": null
     },
     {
       "classes": [
-        "strut"
+        "katex-strut"
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/1:katex-html/0:base/0:strut",
+      "path": "root/1:katex-html/0:katex-base/0:katex-strut",
       "type": "Span",
       "width": null
     },
@@ -48,7 +48,7 @@
       ],
       "depth": 0,
       "height": 0.69444,
-      "path": "root/1:katex-html/0:base/1:mord.text",
+      "path": "root/1:katex-html/0:katex-base/1:mord.text",
       "type": "Span",
       "width": null
     },
@@ -60,7 +60,7 @@
       ],
       "depth": 0,
       "height": 0.69444,
-      "path": "root/1:katex-html/0:base/1:mord.text/0:mord..",
+      "path": "root/1:katex-html/0:katex-base/1:mord.text/0:mord..",
       "type": "SymbolNode",
       "width": 0.55556
     }
@@ -69,10 +69,10 @@
   "dpr": 2,
   "fallback": false,
   "id": "text-hi",
-  "katexVersion": "0.17.0",
+  "katexVersion": "0.19.1",
   "pixelBox": {
-    "height": 65,
-    "width": 45.188
+    "height": 68,
+    "width": 48.453
   },
   "root": {
     "classes": [

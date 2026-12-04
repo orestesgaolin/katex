@@ -23,21 +23,21 @@
     },
     {
       "classes": [
-        "base"
+        "katex-base"
       ],
       "depth": 0,
       "height": 0.44445,
-      "path": "root/1:katex-html/0:base",
+      "path": "root/1:katex-html/0:katex-base",
       "type": "Span",
       "width": null
     },
     {
       "classes": [
-        "strut"
+        "katex-strut"
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/1:katex-html/0:base/0:strut",
+      "path": "root/1:katex-html/0:katex-base/0:katex-strut",
       "type": "Span",
       "width": null
     },
@@ -48,7 +48,7 @@
       ],
       "depth": 0,
       "height": 0.43056,
-      "path": "root/1:katex-html/0:base/1:mord.mathnormal",
+      "path": "root/1:katex-html/0:katex-base/1:mord.mathnormal",
       "type": "SymbolNode",
       "width": 0.52859
     },
@@ -58,7 +58,7 @@
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/1:katex-html/0:base/2:mspace",
+      "path": "root/1:katex-html/0:katex-base/2:mspace",
       "type": "Span",
       "width": null
     },
@@ -68,7 +68,7 @@
       ],
       "depth": -0.05555,
       "height": 0.44445,
-      "path": "root/1:katex-html/0:base/3:mbin",
+      "path": "root/1:katex-html/0:katex-base/3:mbin",
       "type": "SymbolNode",
       "width": 0.27778
     },
@@ -78,27 +78,27 @@
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/1:katex-html/0:base/4:mspace",
+      "path": "root/1:katex-html/0:katex-base/4:mspace",
       "type": "Span",
       "width": null
     },
     {
       "classes": [
-        "base"
+        "katex-base"
       ],
       "depth": 0,
       "height": 0.69444,
-      "path": "root/1:katex-html/1:base",
+      "path": "root/1:katex-html/1:katex-base",
       "type": "Span",
       "width": null
     },
     {
       "classes": [
-        "strut"
+        "katex-strut"
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/1:katex-html/1:base/0:strut",
+      "path": "root/1:katex-html/1:katex-base/0:katex-strut",
       "type": "Span",
       "width": null
     },
@@ -109,7 +109,7 @@
       ],
       "depth": 0,
       "height": 0.69444,
-      "path": "root/1:katex-html/1:base/1:mord.mathnormal",
+      "path": "root/1:katex-html/1:katex-base/1:mord.mathnormal",
       "type": "SymbolNode",
       "width": 0.42917
     }
@@ -118,10 +118,10 @@
   "dpr": 2,
   "fallback": false,
   "id": "cdot-a-b",
-  "katexVersion": "0.17.0",
+  "katexVersion": "0.19.1",
   "pixelBox": {
-    "height": 65,
-    "width": 109.484
+    "height": 68,
+    "width": 97.594
   },
   "root": {
     "classes": [

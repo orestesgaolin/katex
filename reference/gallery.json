@@ -24,5 +24,9 @@
   { "id": "pmatrix",             "tex": "\\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}", "displayMode": true },
   { "id": "bmatrix",             "tex": "\\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}", "displayMode": true },
   { "id": "aligned",             "tex": "\\begin{aligned} a &= b \\\\ c &= d \\end{aligned}", "displayMode": true },
-  { "id": "cases",               "tex": "f(x) = \\begin{cases} 1 & x > 0 \\\\ 0 & x \\le 0 \\end{cases}", "displayMode": true }
+  { "id": "cases",               "tex": "f(x) = \\begin{cases} 1 & x > 0 \\\\ 0 & x \\le 0 \\end{cases}", "displayMode": true },
+  { "id": "reflectbox-text",     "tex": "\\reflectbox{abc}",        "displayMode": false },
+  { "id": "mathreflectbox-frac", "tex": "\\mathreflectbox{\\frac{a}{b}}", "displayMode": false },
+  { "id": "mapsfrom",            "tex": "a \\mapsfrom b \\mapsto c", "displayMode": false },
+  { "id": "big-braced-delim",    "tex": "\\big{(} x \\Big{]}",     "displayMode": false }
 ]

@@ -1,0 +1,133 @@
+{
+  "boxCount": 11,
+  "boxes": [
+    {
+      "classes": [
+        "katex"
+      ],
+      "depth": 0.65002,
+      "height": 1.15,
+      "path": "root",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "katex-html"
+      ],
+      "depth": 0.65002,
+      "height": 1.15,
+      "path": "root/1:katex-html",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "katex-base"
+      ],
+      "depth": 0.65002,
+      "height": 1.15,
+      "path": "root/1:katex-html/0:katex-base",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "katex-strut"
+      ],
+      "depth": 0,
+      "height": 0,
+      "path": "root/1:katex-html/0:katex-base/0:katex-strut",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "mord"
+      ],
+      "depth": 0.35001,
+      "height": 0.85,
+      "path": "root/1:katex-html/0:katex-base/1:mord",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "delimsizing",
+        "size1"
+      ],
+      "depth": 0.35001,
+      "height": 0.85,
+      "path": "root/1:katex-html/0:katex-base/1:mord/0:delimsizing.size1",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [],
+      "depth": 0.35001,
+      "height": 0.85,
+      "path": "root/1:katex-html/0:katex-base/1:mord/0:delimsizing.size1/0:SymbolNode",
+      "type": "SymbolNode",
+      "width": 0.45834
+    },
+    {
+      "classes": [
+        "mord",
+        "mathnormal"
+      ],
+      "depth": 0,
+      "height": 0.43056,
+      "path": "root/1:katex-html/0:katex-base/2:mord.mathnormal",
+      "type": "SymbolNode",
+      "width": 0.57153
+    },
+    {
+      "classes": [
+        "mord"
+      ],
+      "depth": 0.65002,
+      "height": 1.15,
+      "path": "root/1:katex-html/0:katex-base/3:mord",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [
+        "delimsizing",
+        "size2"
+      ],
+      "depth": 0.65002,
+      "height": 1.15,
+      "path": "root/1:katex-html/0:katex-base/3:mord/0:delimsizing.size2",
+      "type": "Span",
+      "width": null
+    },
+    {
+      "classes": [],
+      "depth": 0.65002,
+      "height": 1.15,
+      "path": "root/1:katex-html/0:katex-base/3:mord/0:delimsizing.size2/0:SymbolNode",
+      "type": "SymbolNode",
+      "width": 0.47222
+    }
+  ],
+  "displayMode": false,
+  "dpr": 2,
+  "fallback": false,
+  "id": "big-braced-delim",
+  "katexVersion": "0.19.1",
+  "pixelBox": {
+    "height": 68,
+    "width": 87.266
+  },
+  "root": {
+    "classes": [
+      "katex"
+    ],
+    "depth": 0.65002,
+    "height": 1.15,
+    "type": "Span",
+    "width": null
+  },
+  "tex": "\\big{(} x \\Big{]}"
+}

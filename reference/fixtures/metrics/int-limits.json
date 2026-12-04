@@ -33,21 +33,21 @@
     },
     {
       "classes": [
-        "base"
+        "katex-base"
       ],
       "depth": 0.91195,
       "height": 1.56401,
-      "path": "root/0:katex/1:katex-html/0:base",
+      "path": "root/0:katex/1:katex-html/0:katex-base",
       "type": "Span",
       "width": null
     },
     {
       "classes": [
-        "strut"
+        "katex-strut"
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/0:katex/1:katex-html/0:base/0:strut",
+      "path": "root/0:katex/1:katex-html/0:katex-base/0:katex-strut",
       "type": "Span",
       "width": null
     },
@@ -57,7 +57,7 @@
       ],
       "depth": 0.91195,
       "height": 1.56401,
-      "path": "root/0:katex/1:katex-html/0:base/1:mop",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mop",
       "type": "Span",
       "width": null
     },
@@ -69,7 +69,7 @@
       ],
       "depth": 0.86225,
       "height": 1.36,
-      "path": "root/0:katex/1:katex-html/0:base/1:mop/0:mop.op-symbol.large-op",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mop/0:mop.op-symbol.large-op",
       "type": "SymbolNode",
       "width": 0.55556
     },
@@ -79,7 +79,7 @@
       ],
       "depth": 0.91195,
       "height": 1.56401,
-      "path": "root/0:katex/1:katex-html/0:base/1:mop/1:msupsub",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mop/1:msupsub",
       "type": "Span",
       "width": null
     },
@@ -90,7 +90,7 @@
       ],
       "depth": 0.91195,
       "height": 1.56401,
-      "path": "root/0:katex/1:katex-html/0:base/1:mop/1:msupsub/0:vlist-t.vlist-t2",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mop/1:msupsub/0:vlist-t.vlist-t2",
       "type": "Span",
       "width": null
     },
@@ -100,7 +100,7 @@
       ],
       "depth": 0,
       "height": 0.45111,
-      "path": "root/0:katex/1:katex-html/0:base/1:mop/1:msupsub/0:vlist-t.vlist-t2/0:vlist-r",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mop/1:msupsub/0:vlist-t.vlist-t2/0:vlist-r",
       "type": "Span",
       "width": null
     },
@@ -110,7 +110,7 @@
       ],
       "depth": 0,
       "height": 0.45111,
-      "path": "root/0:katex/1:katex-html/0:base/1:mop/1:msupsub/0:vlist-t.vlist-t2/0:vlist-r/0:vlist",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mop/1:msupsub/0:vlist-t.vlist-t2/0:vlist-r/0:vlist",
       "type": "Span",
       "width": null
     },
@@ -118,7 +118,7 @@
       "classes": [],
       "depth": 0,
       "height": 0.45111,
-      "path": "root/0:katex/1:katex-html/0:base/1:mop/1:msupsub/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mop/1:msupsub/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span",
       "type": "Span",
       "width": null
     },
@@ -128,20 +128,20 @@
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/0:katex/1:katex-html/0:base/1:mop/1:msupsub/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/0:pstrut",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mop/1:msupsub/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/0:pstrut",
       "type": "Span",
       "width": null
     },
     {
       "classes": [
-        "sizing",
+        "katex-sizing",
         "reset-size6",
         "size3",
         "mtight"
       ],
       "depth": 0,
       "height": 0.45111,
-      "path": "root/0:katex/1:katex-html/0:base/1:mop/1:msupsub/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/1:sizing.reset-size6.size3.mtight",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mop/1:msupsub/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/1:katex-sizing.reset-size6.size3.mtight",
       "type": "Span",
       "width": null
     },
@@ -154,7 +154,7 @@
       ],
       "depth": 0,
       "height": 0.64444,
-      "path": "root/0:katex/1:katex-html/0:base/1:mop/1:msupsub/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/1:sizing.reset-size6.size3.mtight/0:mord...mtight",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mop/1:msupsub/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/0:Span/1:katex-sizing.reset-size6.size3.mtight/0:mord...mtight",
       "type": "SymbolNode",
       "width": 0.5
     },
@@ -162,7 +162,7 @@
       "classes": [],
       "depth": 0,
       "height": 0.45111,
-      "path": "root/0:katex/1:katex-html/0:base/1:mop/1:msupsub/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mop/1:msupsub/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span",
       "type": "Span",
       "width": null
     },
@@ -172,20 +172,20 @@
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/0:katex/1:katex-html/0:base/1:mop/1:msupsub/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/0:pstrut",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mop/1:msupsub/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/0:pstrut",
       "type": "Span",
       "width": null
     },
     {
       "classes": [
-        "sizing",
+        "katex-sizing",
         "reset-size6",
         "size3",
         "mtight"
       ],
       "depth": 0,
       "height": 0.45111,
-      "path": "root/0:katex/1:katex-html/0:base/1:mop/1:msupsub/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/1:sizing.reset-size6.size3.mtight",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mop/1:msupsub/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/1:katex-sizing.reset-size6.size3.mtight",
       "type": "Span",
       "width": null
     },
@@ -198,7 +198,7 @@
       ],
       "depth": 0,
       "height": 0.64444,
-      "path": "root/0:katex/1:katex-html/0:base/1:mop/1:msupsub/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/1:sizing.reset-size6.size3.mtight/0:mord...mtight",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mop/1:msupsub/0:vlist-t.vlist-t2/0:vlist-r/0:vlist/1:Span/1:katex-sizing.reset-size6.size3.mtight/0:mord...mtight",
       "type": "SymbolNode",
       "width": 0.5
     },
@@ -208,7 +208,7 @@
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/0:katex/1:katex-html/0:base/1:mop/1:msupsub/0:vlist-t.vlist-t2/0:vlist-r/1:vlist-s",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mop/1:msupsub/0:vlist-t.vlist-t2/0:vlist-r/1:vlist-s",
       "type": "Span",
       "width": null
     },
@@ -216,7 +216,7 @@
       "classes": [],
       "depth": 0,
       "height": 0,
-      "path": "root/0:katex/1:katex-html/0:base/1:mop/1:msupsub/0:vlist-t.vlist-t2/0:vlist-r/1:vlist-s/0:SymbolNode",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mop/1:msupsub/0:vlist-t.vlist-t2/0:vlist-r/1:vlist-s/0:SymbolNode",
       "type": "SymbolNode",
       "width": 0
     },
@@ -226,7 +226,7 @@
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/0:katex/1:katex-html/0:base/1:mop/1:msupsub/0:vlist-t.vlist-t2/1:vlist-r",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mop/1:msupsub/0:vlist-t.vlist-t2/1:vlist-r",
       "type": "Span",
       "width": null
     },
@@ -236,7 +236,7 @@
       ],
       "depth": 0,
       "height": 0,
-      "path": "root/0:katex/1:katex-html/0:base/1:mop/1:msupsub/0:vlist-t.vlist-t2/1:vlist-r/0:vlist",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mop/1:msupsub/0:vlist-t.vlist-t2/1:vlist-r/0:vlist",
       "type": "Span",
       "width": null
     },
@@ -244,7 +244,7 @@
       "classes": [],
       "depth": 0,
       "height": 0,
-      "path": "root/0:katex/1:katex-html/0:base/1:mop/1:msupsub/0:vlist-t.vlist-t2/1:vlist-r/0:vlist/0:Span",
+      "path": "root/0:katex/1:katex-html/0:katex-base/1:mop/1:msupsub/0:vlist-t.vlist-t2/1:vlist-r/0:vlist/0:Span",
       "type": "Span",
       "width": null
     }
@@ -253,10 +253,10 @@
   "dpr": 2,
   "fallback": false,
   "id": "int-limits",
-  "katexVersion": "0.17.0",
+  "katexVersion": "0.19.1",
   "pixelBox": {
     "height": 143.797,
-    "width": 64.953
+    "width": 81.328
   },
   "root": {
     "classes": [
