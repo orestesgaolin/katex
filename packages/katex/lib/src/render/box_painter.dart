@@ -285,7 +285,32 @@ class KatexBoxPainter extends CustomPainter {
         _collectHorizontal(node.children, x, baselineY, currentColor, ops);
       case SpanNode():
         final spanColor = _parseColor(node.color) ?? currentColor;
-        _collectHorizontal(node.children, x, baselineY, spanColor, ops);
+        if (!node.reflect) {
+          _collectHorizontal(node.children, x, baselineY, spanColor, ops);
+          break;
+        }
+        // \reflectbox: collect the children normally, then mirror each leaf
+        // about the span's horizontal center (axis = x + width / 2).
+        final inner = <_LeafOp>[];
+        _collectHorizontal(node.children, x, baselineY, spanColor, inner);
+        final axis2 = 2 * x + node.width * fontSize;
+        for (final op in inner) {
+          final b = op.bounds;
+          ops.add(
+            _LeafOp(
+              left: axis2 - b.right,
+              bounds: Rect.fromLTRB(axis2 - b.right, b.top, axis2 - b.left, b.bottom),
+              draw: (c) {
+                c
+                  ..save()
+                  ..translate(axis2, 0)
+                  ..scale(-1, 1);
+                op.draw(c);
+                c.restore();
+              },
+            ),
+          );
+        }
       case VList():
         for (final pos in node.positions) {
           _collect(
@@ -776,7 +801,17 @@ class KatexBoxPainter extends CustomPainter {
     Color currentColor,
   ) {
     final spanColor = _parseColor(node.color) ?? currentColor;
+    if (!node.reflect) {
+      _paintHorizontal(canvas, node.children, x, baselineY, spanColor);
+      return;
+    }
+    // \reflectbox: CSS `transform: scaleX(-1)` about the span's center.
+    canvas
+      ..save()
+      ..translate(2 * x + node.width * fontSize, 0)
+      ..scale(-1, 1);
     _paintHorizontal(canvas, node.children, x, baselineY, spanColor);
+    canvas.restore();
   }
 
   // --- VList ----------------------------------------------------------------
