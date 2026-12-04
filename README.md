@@ -55,7 +55,7 @@ _how they render_, which is the main reason this project exists.
 | Flutter web                       | tested on the legacy DomCanvas renderer; ["expected to break with CanvasKit"](https://github.com/simpleclub/flutter_math) | renders on **CanvasKit** (`TextPainter` + `Canvas`); the demo site embeds it via CanvasKit                          |
 | Selection / copy / TeX round-trip | **Yes** (`SelectableMath`, experimental)                                                                                  | not yet                                                                                                             |
 | Coverage / maturity               | **mature** — near-complete KaTeX coverage, years of development                                                           | **MVP** — broad but still growing (stretchy geometry, full macro set, more environments are incremental)            |
-| Verification                      | —                                                                                                                         | layout **verified against original KaTeX** — per-box dimensions vs a pinned-KaTeX oracle (26/26), plus visual diffs |
+| Verification                      | —                                                                                                                         | layout **verified against original KaTeX** — per-box dimensions vs a pinned-KaTeX oracle (30/30), plus visual diffs |
 | Maintenance                       | original unmaintained; fork active                                                                                        | new / active                                                                                                        |
 
 ### vs `flutter_tex`
