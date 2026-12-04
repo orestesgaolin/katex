@@ -1,0 +1,31 @@
+name: katex_dart (pure Dart)
+
+on:
+  push:
+    paths:
+      - "packages/katex_dart/**"
+      - "reference/gallery.json"
+      - "reference/fixtures/**"
+      - ".github/workflows/katex_dart.yml"
+  pull_request:
+    paths:
+      - "packages/katex_dart/**"
+      - "reference/gallery.json"
+      - "reference/fixtures/**"
+      - ".github/workflows/katex_dart.yml"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: packages/katex_dart
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dart-lang/setup-dart@v1
+        with:
+          sdk: stable
+      - run: dart pub get
+      - run: dart analyze --fatal-infos
+      - run: dart format --output=none --set-exit-if-changed lib test
+      - run: dart test

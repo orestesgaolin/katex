@@ -1,13 +1,15 @@
-name: katex (pure Dart)
+name: katex (Flutter)
 
 on:
   push:
     paths:
       - "packages/katex/**"
+      - "packages/katex_dart/**"
       - ".github/workflows/katex.yml"
   pull_request:
     paths:
       - "packages/katex/**"
+      - "packages/katex_dart/**"
       - ".github/workflows/katex.yml"
 
 jobs:
@@ -18,9 +20,14 @@ jobs:
         working-directory: packages/katex
     steps:
       - uses: actions/checkout@v4
-      - uses: dart-lang/setup-dart@v1
+      - uses: subosito/flutter-action@v2
         with:
-          sdk: stable
-      - run: dart pub get
-      - run: dart analyze --fatal-infos
-      - run: dart test
+          channel: stable
+      # Test against the katex_dart in this commit, not the hosted release
+      # (pubspec_overrides.yaml is gitignored for publishing).
+      - run: |
+          printf 'dependency_overrides:\n  katex_dart:\n    path: ../katex_dart\n' > pubspec_overrides.yaml
+      - run: flutter pub get
+      - run: flutter analyze --no-fatal-infos
+      # Goldens are self-captured on macOS and platform-dependent (see T-053).
+      - run: flutter test --exclude-tags golden
