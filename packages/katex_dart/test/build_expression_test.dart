@@ -276,7 +276,7 @@ void main() {
     (SpanNode rootWrap, VList indexVList) findRoot(BoxNode root) {
       final wrap = _flatten(
         root,
-      ).whereType<SpanNode>().firstWhere((s) => s.classes.contains('root'));
+      ).whereType<SpanNode>().firstWhere((s) => s.classes.contains('katex-root'));
       final vlist = _flatten(wrap).whereType<VList>().first;
       return (wrap, vlist);
     }
@@ -284,7 +284,7 @@ void main() {
     test(r'no index: \sqrt{x} emits no .root wrapper (no regression)', () {
       final nodes = _flatten(renderToBox(r'\sqrt{x}'));
       expect(
-        nodes.whereType<SpanNode>().where((s) => s.classes.contains('root')),
+        nodes.whereType<SpanNode>().where((s) => s.classes.contains('katex-root')),
         isEmpty,
         reason: r'plain \sqrt{x} must not introduce a root-index wrapper',
       );

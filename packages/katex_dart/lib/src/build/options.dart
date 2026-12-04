@@ -71,6 +71,7 @@ class Options {
     this.fontShape = '',
     this.maxSize = double.infinity,
     this.minRuleThickness = 0,
+    this.strict = false,
   }) : size = size ?? baseSize,
        textSize = textSize ?? size ?? baseSize,
        sizeMultiplier = _sizeMultipliers[(size ?? baseSize) - 1];
@@ -81,10 +82,12 @@ class Options {
     Style style = Style.DISPLAY,
     double maxSize = double.infinity,
     double minRuleThickness = 0,
+    Object strict = false,
   }) => Options(
     style: style,
     maxSize: maxSize,
     minRuleThickness: minRuleThickness,
+    strict: strict,
   );
 
   /// The base size index (KaTeX's `BASESIZE`), `\normalsize`.
@@ -126,6 +129,10 @@ class Options {
   /// The minimum rule (bar) thickness.
   final double minRuleThickness;
 
+  /// The `strict` setting (see [handleStrict]), used to report build-time
+  /// issues such as missing character metrics (`symbolNotInFont`).
+  final Object strict;
+
   /// Clamps a rule [thickness] up to [minRuleThickness] (KaTeX floors every
   /// fraction bar / frame / array rule at the configured minimum).
   double floorRuleThickness(double thickness) => thickness > minRuleThickness ? thickness : minRuleThickness;
@@ -161,6 +168,7 @@ class Options {
       fontShape: fontShape ?? this.fontShape,
       maxSize: maxSize ?? this.maxSize,
       minRuleThickness: minRuleThickness ?? this.minRuleThickness,
+      strict: strict,
     );
   }
 

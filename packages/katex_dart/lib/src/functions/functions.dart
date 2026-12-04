@@ -60,6 +60,7 @@ void ensureRegistered() {
   _registerVcenter();
   _registerPmb();
   _registerHbox();
+  _registerReflectbox();
   _registerRule();
   _registerMath();
   enclose_fn.registerEnclose();
@@ -633,7 +634,7 @@ void _registerDelimiters() {
       numArgs: 1,
       argTypes: const <ArgType?>[ArgType.primitive],
       handler: (context, args, optArgs) {
-        final delim = _checkDelimiter(args[0], context);
+        final delim = _checkDelimiter(normalizeArgument(args[0]), context);
         final info = _delimiterSizes[context.funcName]!;
         return DelimsizingNode(
           mode: context.parser.mode,
@@ -1304,11 +1305,11 @@ void _registerEnvironmentCommands() {
         if (nameGroup is! OrdGroupNode) {
           throw ParseError('Invalid environment name');
         }
-        final envNameBuf = StringBuffer();
-        for (final node in nameGroup.body) {
-          envNameBuf.write(_assertTextord(node).text);
-        }
-        final envName = envNameBuf.toString();
+        final envName = assertCharacterGroup(
+          nameGroup,
+          'Environment name should contain only text characters and spaces',
+          allowSpaces: true,
+        );
 
         if (context.funcName == r'\begin') {
           final env = environments[envName];
@@ -1457,6 +1458,29 @@ void _registerHtmlMathml() {
 // html.ts — \htmlClass / \htmlId / \htmlStyle / \htmlData
 // ---------------------------------------------------------------------------
 
+/// Splits a `\htmlData` value on commas, treating `{,}` as an escaped
+/// literal comma. Braces are used rather than a backslash because `\,` is a
+/// macro (thin space) that expands before the raw argument is read.
+/// Mirrors KaTeX 0.18.1.
+List<String> _splitHtmlData(String value) {
+  const escapedComma = '{,}';
+  final data = <String>[];
+  final current = StringBuffer();
+  for (var i = 0; i < value.length; i++) {
+    if (value.startsWith(escapedComma, i)) {
+      current.write(',');
+      i += escapedComma.length - 1;
+    } else if (value[i] == ',') {
+      data.add(current.toString());
+      current.clear();
+    } else {
+      current.write(value[i]);
+    }
+  }
+  data.add(current.toString());
+  return data;
+}
+
 void _registerHtml() {
   defineFunction(
     <String>[r'\htmlClass', r'\htmlId', r'\htmlStyle', r'\htmlData'],
@@ -1498,7 +1522,7 @@ void _registerHtml() {
               'style': value,
             };
           case r'\htmlData':
-            final data = value.split(',');
+            final data = _splitHtmlData(value);
             for (final item in data) {
               final firstEquals = item.indexOf('=');
               if (firstEquals < 0) {
@@ -1992,16 +2016,15 @@ void _registerChar() {
         if (arg is! OrdGroupNode) {
           throw ParseError(r'\@char expected a grouped argument');
         }
-        final numberBuf = StringBuffer();
-        for (final node in arg.body) {
-          numberBuf.write(_assertTextord(node).text);
-        }
-        final numberStr = numberBuf.toString();
+        final numberStr = assertCharacterGroup(
+          arg,
+          r'\@char has non-numeric argument',
+        );
         final code = int.tryParse(numberStr);
         final String text;
         if (code == null) {
           throw ParseError('\\@char has non-numeric argument $numberStr');
-        } else if (code < 0 || code >= 0x10ffff) {
+        } else if (code < 0 || code > 0x10ffff) {
           throw ParseError('\\@char with invalid code point $numberStr');
         } else if (code <= 0xffff) {
           text = String.fromCharCode(code);
@@ -2122,6 +2145,37 @@ void _registerHbox() {
       handler: (context, args, optArgs) {
         return HboxNode(mode: context.parser.mode, body: ordargument(args[0]));
       },
+    ),
+  );
+}
+
+// ---------------------------------------------------------------------------
+// reflectbox.ts (KaTeX 0.18.7+)
+// ---------------------------------------------------------------------------
+
+void _registerReflectbox() {
+  ParseNode handler(FunctionContext context, List<ParseNode> args, List<ParseNode?> optArgs) =>
+      ReflectboxNode(mode: context.parser.mode, body: args[0]);
+
+  defineFunction(
+    <String>[r'\reflectbox'],
+    FunctionSpec(
+      type: 'reflectbox',
+      numArgs: 1,
+      argTypes: const <ArgType?>[ArgType.hbox],
+      allowedInText: true,
+      handler: handler,
+    ),
+  );
+  // Parses math directly so the builders inherit the surrounding style;
+  // \reflectbox instead takes an hbox argument for LaTeX's text-box behavior.
+  defineFunction(
+    <String>[r'\mathreflectbox'],
+    FunctionSpec(
+      type: 'reflectbox',
+      numArgs: 1,
+      argTypes: const <ArgType?>[ArgType.math],
+      handler: handler,
     ),
   );
 }

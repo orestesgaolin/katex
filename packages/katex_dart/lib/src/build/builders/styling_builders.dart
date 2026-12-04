@@ -146,7 +146,7 @@ BoxNode _buildOverline(ast.OverlineNode group, Options options) {
     ],
   );
   return withAtomClass(
-    makeSpan([vlist], classes: const ['overline']),
+    makeSpan([vlist], classes: const ['katex-overline']),
     'mord',
     options: options,
   );
@@ -167,7 +167,7 @@ BoxNode _buildUnderline(ast.UnderlineNode group, Options options) {
     ],
   );
   return withAtomClass(
-    makeSpan([vlist], classes: const ['underline']),
+    makeSpan([vlist], classes: const ['katex-underline']),
     'mord',
     options: options,
   );

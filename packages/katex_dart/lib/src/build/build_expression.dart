@@ -52,7 +52,7 @@ void ensureBuildersRegistered() {
 // KaTeX stores an atom's math class as the first element of a DOM node's
 // `classes` array. We reproduce this by wrapping a built node in a SpanNode
 // whose `classes[0]` is the mclass name. `atomClassOf` reads it back, and the
-// "mspace"/"mtight"/"newline" markers used by the spacing/break logic are also
+// "mspace"/"mtight"/"katex-newline" markers used by the spacing/break logic are also
 // carried as classes.
 // ---------------------------------------------------------------------------
 
@@ -278,7 +278,7 @@ bool _hasTopLevelNewLine(List<ParseNode> tree) {
 
 // Splits [tree] on top-level `cr` line breaks and stacks each line, left
 // aligned, in a VList. Port of the layout KaTeX gets from CSS
-// `.newline { display: block }`: each line sits on its own baseline, separated
+// `.katex-newline { display: block }`: each line sits on its own baseline, separated
 // by the line's depth + next line's height plus the optional `\\[size]` skip.
 BoxNode _buildHTMLWithLineBreaks(List<ParseNode> tree, Options options) {
   // Split into segments, recording the extra skip carried by each break.
@@ -332,7 +332,10 @@ BoxNode _buildHTMLWithLineBreaks(List<ParseNode> tree, Options options) {
 // Traversal (bin cancellation + spacing), port of `traverseNonSpaceNodes`.
 // ---------------------------------------------------------------------------
 
-void _traverseNonSpace(
+/// Returns the last non-space node visited, so a caller recursing into a
+/// partial group can continue from it (KaTeX threads a mutable `prev` object
+/// through the recursion for the same purpose).
+BoxNode _traverseNonSpace(
   List<BoxNode> nodes,
   BoxNode dummyPrev,
   BoxNode? next,
@@ -352,11 +355,10 @@ void _traverseNonSpace(
     // marker; for the MVP, an HBox with no atom class behaves as a fragment.
     final partial = _checkPartialGroup(node);
     if (partial != null) {
-      _traverseNonSpace(partial, prev, null, isRoot, callback);
-      // After recursion, treat the last child as prev for subsequent nodes
-      // if it carries a class; KaTeX keeps prev across the recursion, so we
-      // do too by leaving `prev` unchanged (the recursion mutated `prev`'s
-      // role via callbacks inserting into `partial`). Advance.
+      // KaTeX keeps `prev` across the recursion: the group's last non-space
+      // node becomes `prev` for the nodes after the group, so spacing such as
+      // the thick space after `\mathrel` inside `\html@mathml` is kept.
+      prev = _traverseNonSpace(partial, prev, null, isRoot, callback);
       i++;
       continue;
     }
@@ -378,6 +380,7 @@ void _traverseNonSpace(
   if (next != null) {
     nodes.remove(next);
   }
+  return prev;
 }
 
 // A partial group does not affect spacing around it; we recurse into its

@@ -33,6 +33,7 @@ void registerExtraBuilders(Map<String, GroupBuilder> registry) {
   registry['pmb'] = (node, options) => _buildPmb(node as ast.PmbNode, options);
   registry['verb'] = (node, options) => _buildVerb(node as ast.VerbNode, options);
   registry['hbox'] = (node, options) => _buildHbox(node as ast.HboxNode, options);
+  registry['reflectbox'] = (node, options) => _buildReflectbox(node as ast.ReflectboxNode, options);
 }
 
 // ---- hbox -----------------------------------------------------------------
@@ -44,6 +45,21 @@ BoxNode _buildHbox(ast.HboxNode group, Options options) {
     isRealGroup: false,
   );
   return makeFragment(elements);
+}
+
+// ---- reflectbox ----------------------------------------------------------
+// KaTeX: makeSpan(["mord", "reflectbox"], [buildGroup(body)]) with CSS
+// `transform: scaleX(-1)`. The box keeps its dimensions; renderers mirror the
+// content about the span's horizontal center.
+
+BoxNode _buildReflectbox(ast.ReflectboxNode group, Options options) {
+  return SpanNode(
+    [buildGroup(group.body, options)],
+    color: options.getColor(),
+    classes: const ['mord', 'reflectbox'],
+    sizeMultiplier: options.sizeMultiplier,
+    reflect: true,
+  );
 }
 
 // ---- mathchoice -----------------------------------------------------------

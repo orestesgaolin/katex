@@ -640,6 +640,7 @@ class SpanNode extends BoxNode {
     this.color,
     this.classes = const [],
     this.sizeMultiplier = 1.0,
+    this.reflect = false,
   });
 
   /// The wrapped children, laid out horizontally like an [HBox].
@@ -655,6 +656,11 @@ class SpanNode extends BoxNode {
   /// A size multiplier applied to the group (KaTeX sizing), default `1.0`.
   final double sizeMultiplier;
 
+  /// Whether the content is mirrored horizontally about the span's center
+  /// (KaTeX's `.reflectbox { transform: scaleX(-1) }`). Dimensions are
+  /// unchanged; renderers apply the flip.
+  final bool reflect;
+
   @override
   double get width => _sumWidth(children);
 
@@ -668,7 +674,8 @@ class SpanNode extends BoxNode {
   String toString() =>
       'SpanNode(${children.length} children'
       '${color != null ? ', color: $color' : ''}'
-      '${classes.isNotEmpty ? ', classes: $classes' : ''}, '
+      '${classes.isNotEmpty ? ', classes: $classes' : ''}'
+      '${reflect ? ', reflect' : ''}, '
       '$_dims)';
 }
 

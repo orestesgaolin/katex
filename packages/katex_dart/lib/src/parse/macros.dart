@@ -724,6 +724,12 @@ Map<String, MacroDefinition> _defineBuiltinMacros() {
         r'{\mathclose{\char`⦄}}',
   );
 
+  defineMacro('↤', r'\mapsfrom');
+  defineMacro(
+    r'\mapsfrom',
+    r'\html@mathml{\mathrel{\mathreflectbox{\mapsto}}}{\mathrel{\char`↤}}',
+  );
+
   defineMacro('⦃', r'\lBrace'); // blackboard bold {
   defineMacro('⦄', r'\rBrace'); // blackboard bold }
 

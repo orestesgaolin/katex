@@ -385,7 +385,7 @@ BoxNode _buildAccent(AccentNode group, Options options) {
     );
 
     return withAtomClass(
-      makeSpan([vlist], classes: const ['accent']),
+      makeSpan([vlist], classes: const ['katex-accent']),
       'mord',
       options: options,
     );
@@ -407,7 +407,7 @@ BoxNode _buildAccent(AccentNode group, Options options) {
   );
 
   return withAtomClass(
-    makeSpan([vlist], classes: const ['accent']),
+    makeSpan([vlist], classes: const ['katex-accent']),
     'mord',
     options: options,
   );

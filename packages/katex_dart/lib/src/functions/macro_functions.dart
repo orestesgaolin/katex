@@ -4,7 +4,7 @@
 /// alongside the function-table registration so the dependent macros light up.
 ///
 /// Faithful port of the corresponding `defineMacro` calls in
-/// `reference/node_modules/katex/src/macros.ts` (pinned KaTeX 0.17.0).
+/// `reference/node_modules/katex/src/macros.ts` (pinned KaTeX 0.19.1).
 library;
 
 import 'package:katex_dart/src/parse/macro_expander.dart';

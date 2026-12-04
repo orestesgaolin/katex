@@ -23,6 +23,7 @@ import 'package:katex_dart/src/box/box_node.dart';
 import 'package:katex_dart/src/build/options.dart';
 import 'package:katex_dart/src/font/font_metrics.dart';
 import 'package:katex_dart/src/font/font_types.dart';
+import 'package:katex_dart/src/parse/settings.dart' show handleStrict;
 import 'package:katex_dart/src/symbols/symbols.dart';
 
 /// The result of [lookupSymbol]: the (possibly replaced) [value] and its
@@ -66,6 +67,14 @@ GlyphNode? makeSymbol(
   final resolved = lookup.value;
 
   if (metrics == null) {
+    if (options != null) {
+      handleStrict(
+        strict: options.strict,
+        errorCode: 'symbolNotInFont',
+        errorMsg: "No character metrics for '$value' in style '$fontName' and mode '${mode.name}'",
+        report: true,
+      );
+    }
     return null;
   }
 

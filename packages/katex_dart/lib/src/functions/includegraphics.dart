@@ -1,6 +1,6 @@
 /// Parser handler for `\includegraphics`, ported from
 /// `reference/node_modules/katex/src/functions/includegraphics.ts` (pinned
-/// KaTeX 0.17.0).
+/// KaTeX 0.19.1).
 ///
 /// `\includegraphics[key=val,…]{path}` parses the optional `width`/`height`/
 /// `totalheight`/`alt` keys (sizes are [Measurement]s) and a `url` path, and
